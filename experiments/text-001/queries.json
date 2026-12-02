@@ -1,0 +1,35 @@
+{
+  "val": {
+    "a bright red sleeveless dress": [2510,4391],
+    "a white dress with lace": [7518],
+    "a light beige dress with sleeves": [7064],
+    "a navy blue blazer": [60150,62340],
+    "a short cream jacket": [60981],
+    "black joggers with cuffed ankles": [87087],
+    "bright yellow pants": [87768],
+    "a fitted black knee length skirt": [118725,120386],
+    "a skirt covered in pink flowers": [120921],
+    "a long skirt with a high slit": [129280],
+    "a sleeveless plaid shirt": [157855],
+    "a pale pink long sleeve blouse": [155347],
+    "a white long sleeve top": [158688],
+    "a turquoise collared top": [153100]
+  },
+  "test": {
+    "a bright orange short sleeve dress": [2181],
+    "an olive green sleeveless dress": [2399,6614],
+    "a dress with colorful flowers": [4386],
+    "a plain light colored slip dress": [19852],
+    "a blazer with a floral print": [62323],
+    "a light colored blazer": [61519,63295],
+    "olive cargo pants": [86796],
+    "white cropped trousers": [88669],
+    "burgundy wide leg cropped pants": [88970],
+    "patterned cropped pants or leggings": [91745,91815],
+    "a long skirt with a visible leg slit": [128767,128778,129262,129325],
+    "a long white skirt": [129296,129633],
+    "an off the shoulder dark top": [154532,161350],
+    "a dark blouse with colorful flowers": [157583],
+    "a light gray long sleeve sweater": [160559]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "run_name": "pilot-001",
+  "smoke_only": true,
+  "seed": 42,
+  "train_products_per_category": 20,
+  "val_products_per_category": 6,
+  "steps": 2,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "loss": "symmetric multi-positive contrastive cross entropy",
+  "temperature": 0.07,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "augmentation": "none",
+  "selection": "max validation identity recall@5; first step wins ties",
+  "test": "not read in pilot"
+}

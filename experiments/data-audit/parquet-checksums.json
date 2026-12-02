@@ -1,0 +1,53 @@
+{
+  "dataset": "Marqo/fashion200k",
+  "matching_revision": "b9d0e6c9c14337620e442c93f40f7906942fe893",
+  "verified_on": "2026-12-02",
+  "metadata_url": "https://huggingface.co/api/datasets/Marqo/fashion200k/tree/b9d0e6c9c14337620e442c93f40f7906942fe893/data",
+  "files": [
+    {
+      "file": "data-00000-of-00009.parquet",
+      "bytes": 368297137,
+      "sha256": "f015251237b9a321a4b7e000e497c7168bf9aebc6e9cb600f414487c5c37ffff"
+    },
+    {
+      "file": "data-00001-of-00009.parquet",
+      "bytes": 384094376,
+      "sha256": "7c402b65eb83c7d933cce9ca995883185beade676a29381c87c5572dc47ee188"
+    },
+    {
+      "file": "data-00002-of-00009.parquet",
+      "bytes": 377755615,
+      "sha256": "e99ad8edcc5f874a4cb1d79ef48237cce6664dd963e090157fe26d40578aede1"
+    },
+    {
+      "file": "data-00003-of-00009.parquet",
+      "bytes": 421677140,
+      "sha256": "5add213d73b4dba96a648b0032b59409076d95a56ba50884955cd82c6a237b6f"
+    },
+    {
+      "file": "data-00004-of-00009.parquet",
+      "bytes": 265302392,
+      "sha256": "1587d14f31864d1294192a9cae83de47cab6d0fa3ab8d215da9eecff78e6c9fc"
+    },
+    {
+      "file": "data-00005-of-00009.parquet",
+      "bytes": 394580931,
+      "sha256": "016d2907f628fa59e4ad4d8df0b17270607236b034f6beab8d4a839ab558b88a"
+    },
+    {
+      "file": "data-00006-of-00009.parquet",
+      "bytes": 416801127,
+      "sha256": "de4bddbea3ab3b6bad08100ab9202e8eff504ea63c2bf0126d995bc05412c7ee"
+    },
+    {
+      "file": "data-00007-of-00009.parquet",
+      "bytes": 472265871,
+      "sha256": "c913a783dd9e81e64366b6debdeb784b1ab5ed66c7736a4f94bd5435de9590ea"
+    },
+    {
+      "file": "data-00008-of-00009.parquet",
+      "bytes": 366217081,
+      "sha256": "96233c302e4421ac28938a3a1a6abe2463ad6080b5e7efd231f8a08dc905de1f"
+    }
+  ]
+}

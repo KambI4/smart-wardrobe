@@ -1,0 +1,24 @@
+.discovery h1 { margin: 22px 0 12px; }
+.discovery p, .discovery label { font-size: 14px; line-height: 1.6; }
+.discovery select { margin: 6px; max-width: 100%; font-size: 13px; }
+.reference { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.reference img { width: 84px; height: 104px; object-fit: contain; background: #fff; border-radius: 5px; }
+.reference strong, .reference small { display: block; margin: 5px 0; }
+.reference small { color: #586452; }
+.discovery-controls, .compare-references { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; background: #edf0e9; border-radius: 8px; padding: 18px; margin: 20px 0; }
+.discovery-controls { justify-content: space-between; }
+.compare-references > * { flex: 1 1 240px; }
+.compare-columns { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.compare-columns section { background: white; padding: 18px; border: 1px solid #e3e4de; border-radius: 8px; }
+.compare-columns h2 { font-size: 18px; margin: 0; }
+.compare-columns ol { list-style: none; margin: 0; padding: 0; }
+.compare-columns li { display: grid; grid-template-columns: 1.4em 64px 1fr; gap: 10px; align-items: center; padding: 6px; border-top: 1px solid #e3e4de; font-size: 13px; }
+.compare-columns img { width: 64px; height: 80px; object-fit: contain; }
+.compare-columns .match { background: #eaf1e6; }
+.match strong, .similar-action { display: flex; gap: 6px; align-items: center; color: #455c42; }
+.match strong { margin-top: 4px; }
+.similar-action { margin-top: 12px; font-size: 12px; padding: 8px 0; }
+@media(max-width:700px) {
+  .compare-columns { grid-template-columns: 1fr; }
+  .header nav { flex-wrap: wrap; column-gap: 12px; }
+}

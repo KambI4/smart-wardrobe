@@ -1,0 +1,68 @@
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--green);
+}
+.theme-toggle:hover { background: var(--line); }
+@media (max-width: 700px) {
+  .header nav { order: 1; }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #191d1b;
+  --surface: #232825;
+  --raised: #303832;
+  --tint: #2c3d30;
+  --text: #ebeee8;
+  --muted: #b1baaf;
+  --green: #b0cc9f;
+  --line: #485249;
+  background: var(--page);
+  color: var(--text);
+}
+
+[data-theme="dark"] {
+  & .header, & .card, & .search-panel, & .modal, & .compare-columns section,
+  & .secondary, & .pagination button, & .empty {
+    background: var(--surface);
+    border-color: var(--line);
+  }
+  & .intro-note, & .dataset-banner, & .discovery-controls, & .compare-references,
+  & .compare-columns .match, & .filters .selected {
+    background: var(--tint);
+    border-color: var(--line);
+  }
+  & .dataset-icon, & .collection-title > span, & .empty > span,
+  & .segmented, & .card-actions button:hover { background: var(--raised); }
+  & .primary, & .brand-icon { background: var(--green); color: #172316; }
+  & .primary:hover:not(:disabled) { background: #c7dfb8; }
+  & .intro p, & .dataset-banner p, & .notice, & .subcategory, & .item-id,
+  & .card details, & .card details p, & .empty p, & .help, & .model-note,
+  & .search-settings label, & .filters button, & .segmented button,
+  & .reference small, & .compact p, & footer, & .header nav button,
+  & .collection-title > span, & .loading { color: var(--muted); }
+  & .match strong, & .similar-action, & .filters .selected, & .intro-note,
+  & .empty > span, & .header nav button.active, & .dataset-banner h2 span,
+  & .card-actions button, & .segmented button.selected { color: var(--green); }
+  & .segmented button.selected { background: var(--surface); }
+  & .photo, & .reference img { background: #313532; }
+  & .photo img { mix-blend-mode: normal; }
+  & .category-tag, & .rank { background: #202822ed; color: var(--text); }
+  & .query, & select, & .field input, & .upload {
+    background: var(--page);
+    color: var(--text);
+    border-color: var(--line);
+  }
+  & .query input { background: transparent; color: var(--text); }
+  & input::placeholder { color: var(--muted); }
+  & .query:focus-within, & :focus-visible { outline: 2px solid var(--green); }
+  & .card-bottom, & .compare-columns li, & .dataset-banner h2 span { border-color: var(--line); }
+  & .error { background: #412c28; color: #f4c2ad; border-color: #80584c; }
+  & .overlay { background: #080d0ac9; }
+}

@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "gained": 17,
+    "lost": 4,
+    "both_hit": 106,
+    "both_missed": 23
+  },
+  "examples": {
+    "gained": {
+      "query": 2399,
+      "target": 2400,
+      "original_rank": 18,
+      "adapted_rank": 4
+    },
+    "lost": {
+      "query": 18986,
+      "target": 18987,
+      "original_rank": 5,
+      "adapted_rank": 10
+    },
+    "both_hit": {
+      "query": 2181,
+      "target": 2182,
+      "original_rank": 1,
+      "adapted_rank": 1
+    },
+    "both_missed": {
+      "query": 19852,
+      "target": 19854,
+      "original_rank": 12,
+      "adapted_rank": 11
+    }
+  }
+}

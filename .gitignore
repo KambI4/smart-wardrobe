@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.npm-cache/
+*.tsbuildinfo
+frontend/dist/
+data/
+models/
+runtime/
+*.log
+!experiments/
+
+# Local course handout and regenerable experiment artifacts
+/Глубокое_обучение_6В06112.docx
+/experiments/**/*.jpg
+/experiments/**/*.npz
+/experiments/**/*.pt
+.env
+.env.*
+!.env.example

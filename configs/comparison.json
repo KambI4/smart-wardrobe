@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "products_per_category": {"train": 120, "val": 30, "test": 30},
+  "views_per_product": 2,
+  "epochs": 6,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "selection": "Maximum validation image-to-image Recall@5, earliest epoch wins ties",
+  "baseline": "HSV histogram",
+  "training_target": "normalized English category3",
+  "temperature": 0.07,
+  "weight_decay": 0.01
+}

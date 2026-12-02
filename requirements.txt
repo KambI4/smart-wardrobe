@@ -1,0 +1,12 @@
+# Existing CUDA PyTorch is intentionally not reinstalled here.
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+python-multipart>=0.0.20,<1
+pyarrow>=18
+Pillow>=11
+numpy>=2
+transformers>=4.57,<5
+sentencepiece>=0.2,<1
+sacremoses>=0.2,<1
+httpx>=0.28,<1
+pytest>=8,<10

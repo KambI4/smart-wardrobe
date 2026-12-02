@@ -1,0 +1,33 @@
+{
+  "rows": 201624,
+  "files": 9,
+  "categories": {
+    "dresses": 59090,
+    "jackets": 27127,
+    "pants": 31644,
+    "skirts": 34929,
+    "tops": 48834
+  },
+  "missing_metadata": {},
+  "formats": {
+    "JPEG": 201624
+  },
+  "duplicates": {
+    "image_bytes": 1993
+  },
+  "duplicate_item_ids": 74,
+  "unique_products": 72382,
+  "split_counts": {
+    "val": 29544,
+    "test": 30076,
+    "train": 140011,
+    "excluded": 1993
+  },
+  "components": 71500,
+  "largest_component_rows": 96,
+  "image_validation": "Pillow header and verify for every row; full decode for 27 review samples only",
+  "hash_scope": "SHA256 of encoded bytes, not perceptual deduplication",
+  "demo_size": 240,
+  "excluded_rows": 1993,
+  "seed": 42
+}

@@ -1,0 +1,17 @@
+{
+  "chosen": "original",
+  "validation": {
+    "original": {
+      "recall5": 1.0,
+      "queries": 14,
+      "gallery": 30
+    },
+    "adapted": {
+      "recall5": 1.0,
+      "queries": 14,
+      "gallery": 30
+    }
+  },
+  "adapter_sha256": "d01542dee3cfe2fb9d5d7b0445660791b1ca761a909e813948b679c860220344",
+  "queries_sha256": "e44d95b80f045877b9adcd2253a3eba9339496bfbf826ded7fec33e54b39d3d2"
+}
