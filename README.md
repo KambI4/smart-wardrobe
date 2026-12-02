@@ -2,63 +2,37 @@
 
 Локальный курсовой проект поддерживает просмотр Fashion200K, личный гардероб и поиск CLIP по фотографии, русскому или английскому описанию. Стек проекта — FastAPI, React/TypeScript/Vite и SQLite.
 
-## Запуск на Windows
+## Быстрый запуск на Windows 10/11 x64
 
-Из папки проекта в первом PowerShell:
+1. Скачайте [ZIP проекта](https://github.com/KambI4/smart-wardrobe/archive/refs/heads/main.zip) и полностью распакуйте его в папку, куда можете записывать файлы. Для совместной разработки удобнее получить ту же папку командой `git clone https://github.com/KambI4/smart-wardrobe.git`.
+2. Дважды нажмите **START.cmd**. При первом запуске оставьте окно открытым. Скрипт подготовит Python 3.12, Node.js 24, зависимости, фотографии Fashion200K (3,47 ГБ), веса CLIP и переводчика (около 0,92 ГБ). Затем он проверит контрольные суммы и построит индекс каталога. Заранее выделите около 10 ГБ свободного места. Для первой установки нужен интернет.
+3. Когда серверы будут готовы, откроется http://127.0.0.1:5173. Во вкладке «Данные» доступны 201 624 фотографии. В личный гардероб можно добавлять свои вещи.
+
+Для остановки нажмите Ctrl+C в окне запуска. В следующий раз откройте тот же **START.cmd**. Загруженные файлы и индекс используются повторно. После обрыва интернета снова запустите файл. Приложение хранит добавленные пользователем фотографии и базу гардероба в локальной папке `runtime`.
+
+## Для разработчика
+
+Исходники доступны сразу после распаковки. Интерфейс расположен в `frontend/src`, API в `backend`, код моделей и поиска в `ml`. Адаптеры и сохранённые признаки для воспроизведения экспериментов включены в `experiments/comparison-001` и `experiments/pilot-001`. Для продолжения работы на GitHub можно клонировать репозиторий, создать ветку и отправить изменения с правом записи или через свой форк.
+
+Лаунчер использует имеющиеся Python 3.12 и Node.js 24 или скачивает недостающие инструменты в папку проекта. На новом компьютере устанавливается PyTorch для CPU. Для обучения на GPU можно заранее установить совместимые CUDA-сборки torch и torchvision в локальное окружение `.venv`.
+
+После подготовки окружения серверы можно запустить вручную из **двух окон PowerShell**. Откройте оба в папке проекта. В первом выполните:
 
 ```powershell
-cd C:\Users\User\Desktop\smart-wardrobe
-.\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+.\.venv\Scripts\python.exe -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-Во втором PowerShell:
+Во втором окне:
 
 ```powershell
-cd C:\Users\User\Desktop\smart-wardrobe\frontend
+if (Test-Path '.\runtime\node\node-v24.11.1-win-x64') {
+    $env:Path = (Resolve-Path '.\runtime\node\node-v24.11.1-win-x64').Path + ';' + $env:Path
+}
+cd frontend
 npm.cmd run dev
 ```
 
-Откройте http://127.0.0.1:5173. API: http://127.0.0.1:8000/docs. Для остановки сервера — Ctrl+C в его окне. Если порт занят уже запущенным экземпляром, используйте его либо сначала остановите его. Активация .venv не нужна: команды явно используют нужный Python.
-
-## Подготовка нового окружения
-
-После клонирования откройте PowerShell в корне репозитория. Для проверки использовались Python 3.12 и Node.js 24. Следующие команды создают окружение для запуска на CPU. Для CUDA установите подходящую сборку PyTorch в то же окружение.
-
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
-.\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
-cd frontend
-npm.cmd ci
-cd ..
-```
-
-Каталожные фотографии входят в девять файлов Fashion200K общим размером 3,47 ГБ. В свежей копии проекта скачайте их из версии, использованной в экспериментах.
-
-```powershell
-$revision = 'b9d0e6c9c14337620e442c93f40f7906942fe893'
-New-Item -ItemType Directory -Force data/fashion200k | Out-Null
-foreach ($i in 0..8) {
-    $file = 'data-{0:D5}-of-00009.parquet' -f $i
-    curl.exe --fail --location --retry 3 --output "data/fashion200k/$file" "https://huggingface.co/datasets/Marqo/fashion200k/resolve/$revision/data/$file"
-    if ($LASTEXITCODE -ne 0) { throw "Ошибка скачивания $file" }
-}
-```
-
-После добавления датасета и при отсутствии производных файлов:
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.audit_data
-```
-
-Однократное получение бесплатных публичных весов CLIP (~605 МБ, интернет нужен только здесь):
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.download_model
-.\.venv\Scripts\python.exe -m scripts.download_translator
-```
-
-Во время поисковых запросов приложение не обращается к платным или удалённым inference API. Первый запрос подготавливает признаки демокаталога из 240 изображений; последующие используют кэш. При отсутствии весов сервер явно сообщает об этом.
+API доступен по адресу http://127.0.0.1:8000/docs. Источник и контрольные суммы датасета приведены в [паспорте данных](docs/dataset-card.md).
 
 ## Что работает
 
