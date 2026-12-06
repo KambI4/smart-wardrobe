@@ -6,7 +6,6 @@ Step 2 (--summarise): read the visual labels in labels.csv and write summary.jso
 import argparse
 import csv
 import json
-from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
