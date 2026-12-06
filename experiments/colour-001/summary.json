@@ -1,0 +1,239 @@
+{
+  "queries": [
+    {
+      "number": 1,
+      "split": "development",
+      "kind": "text",
+      "text": "бордовые брюки",
+      "top5": 5,
+      "top10": 7,
+      "results": 10
+    },
+    {
+      "number": 2,
+      "split": "development",
+      "kind": "text",
+      "text": "чёрная юбка",
+      "top5": 4,
+      "top10": 8,
+      "results": 10
+    },
+    {
+      "number": 3,
+      "split": "development",
+      "kind": "text",
+      "text": "белое платье",
+      "top5": 5,
+      "top10": 10,
+      "results": 10
+    },
+    {
+      "number": 4,
+      "split": "development",
+      "kind": "text",
+      "text": "синяя куртка",
+      "top5": 5,
+      "top10": 10,
+      "results": 10
+    },
+    {
+      "number": 5,
+      "split": "development",
+      "kind": "text",
+      "text": "зелёная блузка",
+      "top5": 5,
+      "top10": 10,
+      "results": 10
+    },
+    {
+      "number": 6,
+      "split": "development",
+      "kind": "text",
+      "text": "бежевые брюки",
+      "top5": 4,
+      "top10": 7,
+      "results": 10
+    },
+    {
+      "number": 7,
+      "split": "development",
+      "kind": "text",
+      "text": "розовая юбка",
+      "top5": 5,
+      "top10": 9,
+      "results": 10
+    },
+    {
+      "number": 8,
+      "split": "development",
+      "kind": "text",
+      "text": "серое платье",
+      "top5": 4,
+      "top10": 7,
+      "results": 10
+    },
+    {
+      "number": 9,
+      "split": "development",
+      "kind": "photo",
+      "text": "бордовое",
+      "top5": 5,
+      "top10": 9,
+      "results": 10
+    },
+    {
+      "number": 10,
+      "split": "development",
+      "kind": "photo",
+      "text": "белые",
+      "top5": 5,
+      "top10": 10,
+      "results": 10
+    },
+    {
+      "number": 11,
+      "split": "development",
+      "kind": "photo",
+      "text": "красная",
+      "top5": 5,
+      "top10": 9,
+      "results": 10
+    },
+    {
+      "number": 12,
+      "split": "development",
+      "kind": "photo",
+      "text": "синяя",
+      "top5": 5,
+      "top10": 9,
+      "results": 10
+    },
+    {
+      "number": 13,
+      "split": "holdout",
+      "kind": "text",
+      "text": "бордовое платье",
+      "top5": 5,
+      "top10": 8,
+      "results": 10
+    },
+    {
+      "number": 14,
+      "split": "holdout",
+      "kind": "text",
+      "text": "чёрные брюки",
+      "top5": 4,
+      "top10": 8,
+      "results": 10
+    },
+    {
+      "number": 15,
+      "split": "holdout",
+      "kind": "text",
+      "text": "красная юбка",
+      "top5": 3,
+      "top10": 6,
+      "results": 10
+    },
+    {
+      "number": 16,
+      "split": "holdout",
+      "kind": "text",
+      "text": "жёлтая блузка",
+      "top5": 5,
+      "top10": 9,
+      "results": 10
+    },
+    {
+      "number": 17,
+      "split": "holdout",
+      "kind": "text",
+      "text": "коричневая куртка",
+      "top5": 4,
+      "top10": 8,
+      "results": 10
+    },
+    {
+      "number": 18,
+      "split": "holdout",
+      "kind": "text",
+      "text": "тёмно-синие брюки",
+      "top5": 4,
+      "top10": 8,
+      "results": 10
+    },
+    {
+      "number": 19,
+      "split": "holdout",
+      "kind": "text",
+      "text": "оливковая юбка",
+      "top5": 5,
+      "top10": 10,
+      "results": 10
+    },
+    {
+      "number": 20,
+      "split": "holdout",
+      "kind": "text",
+      "text": "фиолетовое платье",
+      "top5": 4,
+      "top10": 9,
+      "results": 10
+    },
+    {
+      "number": 21,
+      "split": "holdout",
+      "kind": "photo",
+      "text": "коричневая",
+      "top5": 5,
+      "top10": 8,
+      "results": 10
+    },
+    {
+      "number": 22,
+      "split": "holdout",
+      "kind": "photo",
+      "text": "чёрное",
+      "top5": 4,
+      "top10": 6,
+      "results": 10
+    },
+    {
+      "number": 23,
+      "split": "holdout",
+      "kind": "photo",
+      "text": "серые",
+      "top5": 5,
+      "top10": 8,
+      "results": 10
+    },
+    {
+      "number": 24,
+      "split": "holdout",
+      "kind": "photo",
+      "text": "розовая",
+      "top5": 5,
+      "top10": 8,
+      "results": 10
+    }
+  ],
+  "splits": {
+    "development": {
+      "top5_correct": 57,
+      "top5_total": 60,
+      "top5_share": 0.95,
+      "top10_correct": 105,
+      "top10_total": 120,
+      "queries_with_at_most_3_of_5": 0
+    },
+    "holdout": {
+      "top5_correct": 53,
+      "top5_total": 60,
+      "top5_share": 0.8833333333333333,
+      "top10_correct": 96,
+      "top10_total": 120,
+      "queries_with_at_most_3_of_5": 1
+    }
+  },
+  "problem_confirmed": false
+}

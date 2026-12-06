@@ -1,0 +1,13 @@
+{
+  "fixed": "2026-12-06, before any output of this experiment was produced; search code at commit c630422",
+  "text": {
+    "development": ["бордовые брюки", "чёрная юбка", "белое платье", "синяя куртка", "зелёная блузка", "бежевые брюки", "розовая юбка", "серое платье"],
+    "holdout": ["бордовое платье", "чёрные брюки", "красная юбка", "жёлтая блузка", "коричневая куртка", "тёмно-синие брюки", "оливковая юбка", "фиолетовое платье"]
+  },
+  "photo_refinement": {
+    "rule": "Reference photo: 1st or 2nd demo-catalogue row of its category (sorted by row id). Requested colour differs from the reference title colour.",
+    "development": [[4, "бордовое"], [86228, "белые"], [152790, "красная"], [117861, "синяя"]],
+    "holdout": [[59090, "коричневая"], [5, "чёрное"], [86237, "серые"], [152798, "розовая"]]
+  },
+  "limit": 10
+}

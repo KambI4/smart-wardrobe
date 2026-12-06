@@ -13,6 +13,9 @@ type Collection = 'wardrobe' | 'demo'
 type SearchResult = { items: Item[]; catalog_size: number; method?: string; search_note?: string | null }
 export type SearchModel = 'original' | 'adapted'
 
+// experiments/colour-001: 5% of correctly coloured catalogue results carry a title naming another colour variant.
+export const CATALOGUE_TITLE_NOTE = 'Названия взяты из каталога Fashion200K: у разных расцветок одного товара там часто одно название, поэтому цвет в названии может не совпадать с фото. Ориентируйтесь на фотографию.'
+
 // Recall@5 on the sealed Fashion200K test (experiments/comparison-001): same item, other view, 150 candidates.
 export function ModelSelect({value, onChange}: {value: SearchModel; onChange: (value: SearchModel) => void}) {
   return <label title="Recall@5 на отложенном тесте Fashion200K: другой ракурс той же вещи среди 150 товаров">
@@ -81,6 +84,7 @@ export function Similar({item, back}: {item: Item; back: () => void}) {
     {result?.value && (result.value.items.length ? <>
       <p>Показано {result.value.items.length} из {result.value.catalog_size} · по убыванию сходства · {result.value.method}</p>
       {result.value.search_note && <p className="help">{result.value.search_note}</p>}
+      {result.value.items.some(other => !other.name) && <p className="notice">{CATALOGUE_TITLE_NOTE}</p>}
       <div className="grid">{result.value.items.map(other => <article className="card" key={other.id}>
         <div className="photo"><img loading="lazy" src={other.image_url} alt={other.name || other.category3}/></div>
         <div className="card-content"><h3>{other.name || other.category3}</h3></div>

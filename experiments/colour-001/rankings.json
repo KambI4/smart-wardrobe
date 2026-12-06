@@ -1,0 +1,1474 @@
+[
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "бордовые брюки",
+    "number": 1,
+    "translation": "burgundy pants",
+    "note": "Поиск по Fashion200K. Признаки в описании: burgundy. Порядок определён по фотографии. При сортировке учтён оттенок ткани на фото.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 95931,
+        "title": "multicolor velour cuffed maroon track pants",
+        "group": "strong"
+      },
+      {
+        "id": 103007,
+        "title": "black side panel leggings",
+        "group": "strong"
+      },
+      {
+        "id": 96901,
+        "title": "black drapey military taper pants",
+        "group": "strong"
+      },
+      {
+        "id": 92956,
+        "title": "purple julia crepe joggers",
+        "group": "strong"
+      },
+      {
+        "id": 89128,
+        "title": "red sloan-fit print ankle pant",
+        "group": "strong"
+      },
+      {
+        "id": 94833,
+        "title": "red wild nothing rugged pant",
+        "group": "strong"
+      },
+      {
+        "id": 95855,
+        "title": "multicolor effortless essence trousers",
+        "group": "strong"
+      },
+      {
+        "id": 95119,
+        "title": "red cotton-blend track pants",
+        "group": "strong"
+      },
+      {
+        "id": 93527,
+        "title": "red next time pant",
+        "group": "strong"
+      },
+      {
+        "id": 87227,
+        "title": "red cropped track pants",
+        "group": "strong"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "чёрная юбка",
+    "number": 2,
+    "translation": "black skirt",
+    "note": "Поиск по Fashion200K. Признаки в описании: black. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 117871,
+        "title": "black knee length skirt",
+        "group": "similar"
+      },
+      {
+        "id": 118199,
+        "title": "black knee length skirt",
+        "group": "similar"
+      },
+      {
+        "id": 117861,
+        "title": "black exposed zip pencil skirt",
+        "group": "similar"
+      },
+      {
+        "id": 118283,
+        "title": "black solid wrap pencil skirt",
+        "group": "similar"
+      },
+      {
+        "id": 118327,
+        "title": "black knee length skirt",
+        "group": "similar"
+      },
+      {
+        "id": 118056,
+        "title": "black polka dot silk skirt dots",
+        "group": "similar"
+      },
+      {
+        "id": 118225,
+        "title": "black knee length skirt",
+        "group": "similar"
+      },
+      {
+        "id": 118500,
+        "title": "black crepe ruffle skirt",
+        "group": "similar"
+      },
+      {
+        "id": 118254,
+        "title": "black utility wrap belted skirt",
+        "group": "similar"
+      },
+      {
+        "id": 118421,
+        "title": "black knee length skirt",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "белое платье",
+    "number": 3,
+    "translation": "white dress",
+    "note": "Поиск по Fashion200K. Признаки в описании: white. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 355,
+        "title": "white cut-out bandeau mini dress",
+        "group": "similar"
+      },
+      {
+        "id": 1813,
+        "title": "white asymmetric hem dress",
+        "group": "similar"
+      },
+      {
+        "id": 1879,
+        "title": "white trendy plus size crocheted dress",
+        "group": "similar"
+      },
+      {
+        "id": 1161,
+        "title": "white trendy plus size trim sleeveless a-line dress",
+        "group": "similar"
+      },
+      {
+        "id": 722,
+        "title": "white linen wrap dress",
+        "group": "similar"
+      },
+      {
+        "id": 156,
+        "title": "white day dress",
+        "group": "similar"
+      },
+      {
+        "id": 1351,
+        "title": "white cotton shirtdress",
+        "group": "similar"
+      },
+      {
+        "id": 1070,
+        "title": "white spaghetti strap trapeze dress",
+        "group": "similar"
+      },
+      {
+        "id": 1747,
+        "title": "white crepe a-line dress",
+        "group": "similar"
+      },
+      {
+        "id": 139,
+        "title": "white diana dress",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "синяя куртка",
+    "number": 4,
+    "translation": "blue jacket",
+    "note": "Поиск по Fashion200K. Признаки в описании: blue. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 60087,
+        "title": "blue linen two-button jacket",
+        "group": "strong"
+      },
+      {
+        "id": 59508,
+        "title": "blue boutique stretch denim biker jacket",
+        "group": "similar"
+      },
+      {
+        "id": 59343,
+        "title": "blue two-button quilted blazer",
+        "group": "similar"
+      },
+      {
+        "id": 59438,
+        "title": "blue cosmic cobalt stretch crepe cady single button boyfriend blazer",
+        "group": "similar"
+      },
+      {
+        "id": 59717,
+        "title": "blue two button suit jacket",
+        "group": "similar"
+      },
+      {
+        "id": 59104,
+        "title": "blue jodie cropped blazer",
+        "group": "similar"
+      },
+      {
+        "id": 59741,
+        "title": "blue women's song freedom blazer",
+        "group": "similar"
+      },
+      {
+        "id": 59881,
+        "title": "blue petite front-zip blazer",
+        "group": "similar"
+      },
+      {
+        "id": 60126,
+        "title": "blue woven button up blazer",
+        "group": "similar"
+      },
+      {
+        "id": 59252,
+        "title": "blue six-button double-breasted velvet blazer",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "зелёная блузка",
+    "number": 5,
+    "translation": "green blouse",
+    "note": "Поиск по Fashion200K. Признаки в описании: green. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 154865,
+        "title": "green silk jewel blouse",
+        "group": "strong"
+      },
+      {
+        "id": 160168,
+        "title": "green petite bell sleeve blouse",
+        "group": "strong"
+      },
+      {
+        "id": 164339,
+        "title": "multicolor hepburn silk shirt is green",
+        "group": "similar"
+      },
+      {
+        "id": 158461,
+        "title": "silk blouse green",
+        "group": "strong"
+      },
+      {
+        "id": 155111,
+        "title": "green knotted hem long sleeve blouse",
+        "group": "strong"
+      },
+      {
+        "id": 159924,
+        "title": "green roll-tab zip-trim blouse only macy's",
+        "group": "strong"
+      },
+      {
+        "id": 163962,
+        "title": "green wyatt embroidered-trim tunic",
+        "group": "strong"
+      },
+      {
+        "id": 159732,
+        "title": "green peasant silk blouse",
+        "group": "strong"
+      },
+      {
+        "id": 157316,
+        "title": "green petite bow blouse",
+        "group": "strong"
+      },
+      {
+        "id": 164519,
+        "title": "embroidered top green",
+        "group": "strong"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "бежевые брюки",
+    "number": 6,
+    "translation": "Beige pants",
+    "note": "Поиск по Fashion200K. Признаки в описании: beige. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 110230,
+        "title": "beige plus organic linen ankle pants",
+        "group": "strong"
+      },
+      {
+        "id": 114164,
+        "title": "beige pleated cotton culottes",
+        "group": "strong"
+      },
+      {
+        "id": 88789,
+        "title": "beige side-zip ankle pants",
+        "group": "strong"
+      },
+      {
+        "id": 110233,
+        "title": "beige petite basic georgette pant",
+        "group": "strong"
+      },
+      {
+        "id": 108755,
+        "title": "beige julia crepe joggers",
+        "group": "strong"
+      },
+      {
+        "id": 86439,
+        "title": "beige slouchy utility cargo pants",
+        "group": "strong"
+      },
+      {
+        "id": 110201,
+        "title": "beige stretch sateen pants",
+        "group": "strong"
+      },
+      {
+        "id": 105435,
+        "title": "beige stretch leather skinny pant",
+        "group": "strong"
+      },
+      {
+        "id": 86511,
+        "title": "beige get right cargo pant",
+        "group": "strong"
+      },
+      {
+        "id": 104556,
+        "title": "beige skinny crop trousers",
+        "group": "strong"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "розовая юбка",
+    "number": 7,
+    "translation": "pink skirt",
+    "note": "Поиск по Fashion200K. Признаки в описании: pink. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 125637,
+        "title": "pink textured twill flounce skirt",
+        "group": "strong"
+      },
+      {
+        "id": 118612,
+        "title": "pink satin a-line skirt",
+        "group": "strong"
+      },
+      {
+        "id": 129095,
+        "title": "pink boutique full length tulle skirt",
+        "group": "strong"
+      },
+      {
+        "id": 120077,
+        "title": "pink madison boutique pleated tulle midi skirt",
+        "group": "strong"
+      },
+      {
+        "id": 119791,
+        "title": "pink striped jacquard skirt",
+        "group": "similar"
+      },
+      {
+        "id": 126032,
+        "title": "pink wrap pencil skirt scallop detail",
+        "group": "similar"
+      },
+      {
+        "id": 127427,
+        "title": "pink satin maxi skirt",
+        "group": "similar"
+      },
+      {
+        "id": 120242,
+        "title": "pink bonded floral pencil skirt",
+        "group": "similar"
+      },
+      {
+        "id": 120260,
+        "title": "pink petite embroidered swing skirt",
+        "group": "similar"
+      },
+      {
+        "id": 123212,
+        "title": "pink denim a-line skirt",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "text",
+    "text": "серое платье",
+    "number": 8,
+    "translation": "gray dress",
+    "note": "Поиск по Fashion200K. Признаки в описании: gray. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 6506,
+        "title": "gray lola cap sleeve midi bodycon dress",
+        "group": "strong"
+      },
+      {
+        "id": 1908,
+        "title": "gray ribbed cami slip dress",
+        "group": "similar"
+      },
+      {
+        "id": 2452,
+        "title": "gray diana midi belted shirt dress",
+        "group": "similar"
+      },
+      {
+        "id": 2033,
+        "title": "gray heathered sheath cutout dress",
+        "group": "similar"
+      },
+      {
+        "id": 7647,
+        "title": "gray back bodice overlay cotton fit flare dress petite",
+        "group": "similar"
+      },
+      {
+        "id": 3702,
+        "title": "gray ribbed jersey midi dress",
+        "group": "similar"
+      },
+      {
+        "id": 976,
+        "title": "gray love dress grey white",
+        "group": "similar"
+      },
+      {
+        "id": 2783,
+        "title": "gray break asymmetric dress",
+        "group": "similar"
+      },
+      {
+        "id": 2642,
+        "title": "gray bodycon dress",
+        "group": "similar"
+      },
+      {
+        "id": 4643,
+        "title": "gray elected knitted dress roll neck detail",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "photo",
+    "reference": 4,
+    "text": "бордовое",
+    "number": 9,
+    "translation": "burgundy dress",
+    "note": "Поиск по Fashion200K. Признаки в описании: burgundy. Порядок определён по фотографии. При сортировке учтён оттенок ткани на фото.",
+    "catalog_size": 192,
+    "results": [
+      {
+        "id": 14806,
+        "title": "red open-shoulder midi dress",
+        "group": null
+      },
+      {
+        "id": 1833,
+        "title": "red asymmetrical chiffon slip dress",
+        "group": null
+      },
+      {
+        "id": 13604,
+        "title": "multicolor sleeveless dress",
+        "group": null
+      },
+      {
+        "id": 14772,
+        "title": "red v-back midi dress",
+        "group": null
+      },
+      {
+        "id": 34787,
+        "title": "multicolor tall halter strappy back maxi dress",
+        "group": null
+      },
+      {
+        "id": 19612,
+        "title": "red x paris midi dress lace print",
+        "group": null
+      },
+      {
+        "id": 9887,
+        "title": "multicolor sleeveless beaded v-neck dress",
+        "group": null
+      },
+      {
+        "id": 13903,
+        "title": "purple bi-stretch a-line dress",
+        "group": null
+      },
+      {
+        "id": 25997,
+        "title": "purple lauren conrad michelle lace trim v-neck gown",
+        "group": null
+      },
+      {
+        "id": 21087,
+        "title": "red sheath dress",
+        "group": null
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "photo",
+    "reference": 86228,
+    "text": "белые",
+    "number": 10,
+    "translation": "white pants",
+    "note": "Поиск по Fashion200K. Признаки в описании: white. Порядок определён по фотографии.",
+    "catalog_size": 191,
+    "results": [
+      {
+        "id": 90235,
+        "title": "white cropped ankle pant",
+        "group": null
+      },
+      {
+        "id": 89962,
+        "title": "white straight-leg cropped pants",
+        "group": null
+      },
+      {
+        "id": 87782,
+        "title": "white cuffed ankle pants",
+        "group": null
+      },
+      {
+        "id": 88890,
+        "title": "white side-stripe cropped pants",
+        "group": null
+      },
+      {
+        "id": 88181,
+        "title": "white straight-leg cropped pants only macy's",
+        "group": null
+      },
+      {
+        "id": 87641,
+        "title": "white side-zip stretch-cotton pants",
+        "group": null
+      },
+      {
+        "id": 87940,
+        "title": "white dayna ankle pants",
+        "group": null
+      },
+      {
+        "id": 88984,
+        "title": "white classic high-waist crop pant",
+        "group": null
+      },
+      {
+        "id": 88981,
+        "title": "white scuba culotte pants",
+        "group": null
+      },
+      {
+        "id": 93505,
+        "title": "white straight-leg solid pants",
+        "group": null
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "photo",
+    "reference": 152790,
+    "text": "красная",
+    "number": 11,
+    "translation": "red top",
+    "note": "Поиск по Fashion200K. Признаки в описании: red. Порядок определён по фотографии.",
+    "catalog_size": 192,
+    "results": [
+      {
+        "id": 191512,
+        "title": "multicolor point collar checked top",
+        "group": null
+      },
+      {
+        "id": 171614,
+        "title": "red plaid boyfriend shirt a macy's exclusive style",
+        "group": null
+      },
+      {
+        "id": 157453,
+        "title": "red sleeveless mock neck blouse petite",
+        "group": null
+      },
+      {
+        "id": 158730,
+        "title": "red plus solid point collar shirttail hem blouse",
+        "group": null
+      },
+      {
+        "id": 154443,
+        "title": "red elisa button-up blouse",
+        "group": null
+      },
+      {
+        "id": 176249,
+        "title": "red plaid cotton shirt",
+        "group": null
+      },
+      {
+        "id": 172908,
+        "title": "red plaid roll-tab shirt only macy's",
+        "group": null
+      },
+      {
+        "id": 169272,
+        "title": "red slim fit convertible sleeve portofino shirt",
+        "group": null
+      },
+      {
+        "id": 171629,
+        "title": "red plaid mesh tunic only macy's",
+        "group": null
+      },
+      {
+        "id": 160078,
+        "title": "multicolor shirt blouse",
+        "group": null
+      }
+    ]
+  },
+  {
+    "split": "development",
+    "kind": "photo",
+    "reference": 117861,
+    "text": "синяя",
+    "number": 12,
+    "translation": "blue skirt",
+    "note": "Поиск по Fashion200K. Признаки в описании: blue. Порядок определён по фотографии.",
+    "catalog_size": 192,
+    "results": [
+      {
+        "id": 119497,
+        "title": "blue cotton jacquard reversible skirt",
+        "group": null
+      },
+      {
+        "id": 121843,
+        "title": "blue knee length skirt",
+        "group": null
+      },
+      {
+        "id": 120272,
+        "title": "blue stretch denim pencil skirt",
+        "group": null
+      },
+      {
+        "id": 125193,
+        "title": "blue colorblock pencil skirt",
+        "group": null
+      },
+      {
+        "id": 121781,
+        "title": "blue body-con midi skirt",
+        "group": null
+      },
+      {
+        "id": 118525,
+        "title": "blue heathered pencil skirt",
+        "group": null
+      },
+      {
+        "id": 119930,
+        "title": "blue knee length skirt",
+        "group": null
+      },
+      {
+        "id": 119320,
+        "title": "blue knee length skirt",
+        "group": null
+      },
+      {
+        "id": 120617,
+        "title": "blue stretch pencil skirt",
+        "group": null
+      },
+      {
+        "id": 119197,
+        "title": "blue knee length skirt",
+        "group": null
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "бордовое платье",
+    "number": 13,
+    "translation": "burgundy dress",
+    "note": "Поиск по Fashion200K. Признаки в описании: burgundy. Порядок определён по фотографии. При сортировке учтён оттенок ткани на фото.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 7845,
+        "title": "multicolor scarlett ribbed sweater dress",
+        "group": "strong"
+      },
+      {
+        "id": 10795,
+        "title": "purple lace neck tiered cocktail dress",
+        "group": "strong"
+      },
+      {
+        "id": 1833,
+        "title": "red asymmetrical chiffon slip dress",
+        "group": "strong"
+      },
+      {
+        "id": 6232,
+        "title": "multicolor elisa dress",
+        "group": "strong"
+      },
+      {
+        "id": 12133,
+        "title": "red bodycon dress",
+        "group": "strong"
+      },
+      {
+        "id": 10621,
+        "title": "multicolor crepe cowl dress",
+        "group": "strong"
+      },
+      {
+        "id": 6772,
+        "title": "purple ellie jersey dress",
+        "group": "strong"
+      },
+      {
+        "id": 7229,
+        "title": "multicolor wine ponte shirt dress",
+        "group": "strong"
+      },
+      {
+        "id": 7688,
+        "title": "purple 3/4 length dress",
+        "group": "strong"
+      },
+      {
+        "id": 7374,
+        "title": "multicolor petite leather dress",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "чёрные брюки",
+    "number": 14,
+    "translation": "black pants",
+    "note": "Поиск по Fashion200K. Признаки в описании: black. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 87306,
+        "title": "black cropped kick flare pants",
+        "group": "similar"
+      },
+      {
+        "id": 87248,
+        "title": "black urban essentials capri pants",
+        "group": "similar"
+      },
+      {
+        "id": 86938,
+        "title": "black field cargo pant stretch twill",
+        "group": "similar"
+      },
+      {
+        "id": 87218,
+        "title": "black double knit jersey pant",
+        "group": "similar"
+      },
+      {
+        "id": 87294,
+        "title": "black genesis cropped trousers",
+        "group": "similar"
+      },
+      {
+        "id": 86635,
+        "title": "black dune cargo pant",
+        "group": "similar"
+      },
+      {
+        "id": 87068,
+        "title": "black wannabettabutt skinny leg cargo pants",
+        "group": "similar"
+      },
+      {
+        "id": 86585,
+        "title": "black performance capri cargo pants",
+        "group": "similar"
+      },
+      {
+        "id": 86676,
+        "title": "black lace embroidered trackpants",
+        "group": "similar"
+      },
+      {
+        "id": 86228,
+        "title": "black cropped straight-leg pants red grain de poudre wool",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "красная юбка",
+    "number": 15,
+    "translation": "red skirt",
+    "note": "Поиск по Fashion200K. Признаки в описании: red. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 123033,
+        "title": "red tie front shirt",
+        "group": "similar"
+      },
+      {
+        "id": 126541,
+        "title": "red abstract print jacquard skirt",
+        "group": "similar"
+      },
+      {
+        "id": 120113,
+        "title": "red petite irene asymmetric slinky skirt",
+        "group": "similar"
+      },
+      {
+        "id": 122049,
+        "title": "red mesh inset crop top skirt set",
+        "group": "similar"
+      },
+      {
+        "id": 120054,
+        "title": "red lexi midi jersey tube skirt",
+        "group": "similar"
+      },
+      {
+        "id": 120045,
+        "title": "red evelina curved split front midi skirt",
+        "group": "similar"
+      },
+      {
+        "id": 125121,
+        "title": "red high waisted pencil skirt",
+        "group": "similar"
+      },
+      {
+        "id": 127304,
+        "title": "red pleated maxi skirt",
+        "group": "similar"
+      },
+      {
+        "id": 123768,
+        "title": "red knee length skirt",
+        "group": "similar"
+      },
+      {
+        "id": 124065,
+        "title": "red crepe pencil skirt",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "жёлтая блузка",
+    "number": 16,
+    "translation": "yellow blouse",
+    "note": "Поиск по Fashion200K. Признаки в описании: yellow. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 154578,
+        "title": "yellow kerra silk blouse",
+        "group": "strong"
+      },
+      {
+        "id": 153477,
+        "title": "yellow kerra silk blouse",
+        "group": "strong"
+      },
+      {
+        "id": 164531,
+        "title": "yellow mixed lace top",
+        "group": "similar"
+      },
+      {
+        "id": 174412,
+        "title": "yellow slim shirt",
+        "group": "strong"
+      },
+      {
+        "id": 158441,
+        "title": "yellow v-neck top only macy's",
+        "group": "strong"
+      },
+      {
+        "id": 172919,
+        "title": "yellow utility shirt only macy's",
+        "group": "strong"
+      },
+      {
+        "id": 162033,
+        "title": "yellow charlotte top",
+        "group": "strong"
+      },
+      {
+        "id": 184262,
+        "title": "yellow v neck mesh tee",
+        "group": "similar"
+      },
+      {
+        "id": 158299,
+        "title": "yellow flowy blouse",
+        "group": "strong"
+      },
+      {
+        "id": 185716,
+        "title": "yellow ribbed knit v-neck top",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "коричневая куртка",
+    "number": 17,
+    "translation": "brown jacket",
+    "note": "Поиск по Fashion200K. Признаки в описании: brown. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 67249,
+        "title": "brown leather wrap jacket",
+        "group": "strong"
+      },
+      {
+        "id": 67870,
+        "title": "brown tan suedette rib sleeve jacket",
+        "group": "strong"
+      },
+      {
+        "id": 65250,
+        "title": "brown utility jacket only macy's",
+        "group": "strong"
+      },
+      {
+        "id": 62096,
+        "title": "brown crosshatch suit jacket plus size",
+        "group": "strong"
+      },
+      {
+        "id": 69223,
+        "title": "women's selvedge duck cloth jacket brown",
+        "group": "strong"
+      },
+      {
+        "id": 63024,
+        "title": "brown fringe suede jacket",
+        "group": "strong"
+      },
+      {
+        "id": 67496,
+        "title": "brown check blazer a fabric",
+        "group": "similar"
+      },
+      {
+        "id": 63186,
+        "title": "brown le suede crop trench jacket",
+        "group": "strong"
+      },
+      {
+        "id": 66285,
+        "title": "brown nly suede biker jacket",
+        "group": "strong"
+      },
+      {
+        "id": 61316,
+        "title": "brown high low biker jacket",
+        "group": "strong"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "тёмно-синие брюки",
+    "number": 18,
+    "translation": "navy pants",
+    "note": "Поиск по Fashion200K. Признаки в описании: navy. Порядок определён по фотографии. При сортировке учтён оттенок ткани на фото.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 87837,
+        "title": "blue plus size tummy-control capri pants only macy's",
+        "group": "strong"
+      },
+      {
+        "id": 88457,
+        "title": "blue abbie crop chino twill",
+        "group": "strong"
+      },
+      {
+        "id": 87620,
+        "title": "blue anja traveler capri",
+        "group": "strong"
+      },
+      {
+        "id": 86536,
+        "title": "blue plus size ruched cargo pants",
+        "group": "similar"
+      },
+      {
+        "id": 86421,
+        "title": "blue women's harem cargo pants",
+        "group": "strong"
+      },
+      {
+        "id": 94373,
+        "title": "blue women's slim leg serge stitched tailored pants navy",
+        "group": "strong"
+      },
+      {
+        "id": 87938,
+        "title": "blue cropped pleated pants",
+        "group": "strong"
+      },
+      {
+        "id": 88109,
+        "title": "blue marion crop bay twill",
+        "group": "similar"
+      },
+      {
+        "id": 86242,
+        "title": "blue twiggy slip legging",
+        "group": "strong"
+      },
+      {
+        "id": 87688,
+        "title": "blue seraphina ii crop trouser",
+        "group": "strong"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "оливковая юбка",
+    "number": 19,
+    "translation": "olive skirt",
+    "note": "Поиск по Fashion200K. Признаки в описании: olive. Порядок определён по фотографии. При сортировке учтён оттенок ткани на фото.",
+    "catalog_size": 37,
+    "results": [
+      {
+        "id": 151456,
+        "title": "green pleated cotton-twill mini skirt",
+        "group": "strong"
+      },
+      {
+        "id": 142131,
+        "title": "multicolor reversible midi skirt",
+        "group": "strong"
+      },
+      {
+        "id": 151807,
+        "title": "green a-line mini skirt scallop hem",
+        "group": "strong"
+      },
+      {
+        "id": 146438,
+        "title": "blue corduroy mini skirt",
+        "group": "strong"
+      },
+      {
+        "id": 147524,
+        "title": "multicolor zipper a-line skirt",
+        "group": "strong"
+      },
+      {
+        "id": 122232,
+        "title": "blue jersey cotton skirt",
+        "group": "strong"
+      },
+      {
+        "id": 152393,
+        "title": "green leather naval skirt",
+        "group": "strong"
+      },
+      {
+        "id": 126126,
+        "title": "green scuba knit pencil skirt",
+        "group": "strong"
+      },
+      {
+        "id": 132270,
+        "title": "green all rise skirt",
+        "group": "strong"
+      },
+      {
+        "id": 145314,
+        "title": "black paneled cotton skirt",
+        "group": "strong"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "text",
+    "text": "фиолетовое платье",
+    "number": 20,
+    "translation": "purple dress",
+    "note": "Поиск по Fashion200K. Признаки в описании: purple. Порядок определён по фотографии.",
+    "catalog_size": 64,
+    "results": [
+      {
+        "id": 8909,
+        "title": "purple embellished mikado fit flare dress",
+        "group": "similar"
+      },
+      {
+        "id": 4711,
+        "title": "purple evie pencil dress contrast",
+        "group": "similar"
+      },
+      {
+        "id": 442,
+        "title": "purple crepe dress",
+        "group": "similar"
+      },
+      {
+        "id": 17189,
+        "title": "purple sleeveless sequin plunging v-back dress",
+        "group": "similar"
+      },
+      {
+        "id": 16195,
+        "title": "purple knee-length dress",
+        "group": "similar"
+      },
+      {
+        "id": 11440,
+        "title": "purple maia convertible tulle tea length fit flare dress",
+        "group": "similar"
+      },
+      {
+        "id": 4906,
+        "title": "purple ruffle trim wool silk gazar dress",
+        "group": "similar"
+      },
+      {
+        "id": 9616,
+        "title": "purple petite cutout jersey dress",
+        "group": "similar"
+      },
+      {
+        "id": 5274,
+        "title": "purple sheath dress",
+        "group": "similar"
+      },
+      {
+        "id": 15416,
+        "title": "purple silk round neck party dress",
+        "group": "similar"
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "photo",
+    "reference": 59090,
+    "text": "коричневая",
+    "number": 21,
+    "translation": "brown jacket",
+    "note": "Поиск по Fashion200K. Признаки в описании: brown. Порядок определён по фотографии.",
+    "catalog_size": 192,
+    "results": [
+      {
+        "id": 73001,
+        "title": "brown shearling-trimmed suede biker jacket",
+        "group": null
+      },
+      {
+        "id": 61316,
+        "title": "brown high low biker jacket",
+        "group": null
+      },
+      {
+        "id": 67870,
+        "title": "brown tan suedette rib sleeve jacket",
+        "group": null
+      },
+      {
+        "id": 67249,
+        "title": "brown leather wrap jacket",
+        "group": null
+      },
+      {
+        "id": 70403,
+        "title": "brown corduroy jean jacket",
+        "group": null
+      },
+      {
+        "id": 69223,
+        "title": "women's selvedge duck cloth jacket brown",
+        "group": null
+      },
+      {
+        "id": 62507,
+        "title": "brown women's classic biker jacket",
+        "group": null
+      },
+      {
+        "id": 59992,
+        "title": "brown stretch wool blazer",
+        "group": null
+      },
+      {
+        "id": 67325,
+        "title": "brown women's leather shearling jacket",
+        "group": null
+      },
+      {
+        "id": 59620,
+        "title": "brown coraline woven jacket",
+        "group": null
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "photo",
+    "reference": 5,
+    "text": "чёрное",
+    "number": 22,
+    "translation": "black dress",
+    "note": "Поиск по Fashion200K. Признаки в описании: black. Порядок определён по фотографии.",
+    "catalog_size": 192,
+    "results": [
+      {
+        "id": 9988,
+        "title": "black sequin-embellished wool dress",
+        "group": null
+      },
+      {
+        "id": 5641,
+        "title": "black a-line dress",
+        "group": null
+      },
+      {
+        "id": 4952,
+        "title": "black boutique lace off shoulder midi dress",
+        "group": null
+      },
+      {
+        "id": 8888,
+        "title": "black textured midi dress",
+        "group": null
+      },
+      {
+        "id": 2821,
+        "title": "black lace dress",
+        "group": null
+      },
+      {
+        "id": 2069,
+        "title": "black halter top sleeveless a-line dress",
+        "group": null
+      },
+      {
+        "id": 723,
+        "title": "black crepe a-line dress",
+        "group": null
+      },
+      {
+        "id": 5813,
+        "title": "black petite swing dress",
+        "group": null
+      },
+      {
+        "id": 3897,
+        "title": "black strapless smocked back fit flare dress",
+        "group": null
+      },
+      {
+        "id": 592,
+        "title": "gray into you slip dress",
+        "group": null
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "photo",
+    "reference": 86237,
+    "text": "серые",
+    "number": 23,
+    "translation": "gray pants",
+    "note": "Поиск по Fashion200K. Признаки в описании: gray. Порядок определён по фотографии.",
+    "catalog_size": 192,
+    "results": [
+      {
+        "id": 112675,
+        "title": "gray high waist wool trousers",
+        "group": null
+      },
+      {
+        "id": 87867,
+        "title": "gray mixed media jogger pants",
+        "group": null
+      },
+      {
+        "id": 104814,
+        "title": "gray zip detail jogger",
+        "group": null
+      },
+      {
+        "id": 94049,
+        "title": "gray flared hem jersey trousers",
+        "group": null
+      },
+      {
+        "id": 86626,
+        "title": "gray women's johnny cargo pants",
+        "group": null
+      },
+      {
+        "id": 94508,
+        "title": "gray liberty wool trousers",
+        "group": null
+      },
+      {
+        "id": 86555,
+        "title": "black tapered track trousers",
+        "group": null
+      },
+      {
+        "id": 95768,
+        "title": "gray curve clean ponte peg trouser pintuck detail",
+        "group": null
+      },
+      {
+        "id": 88707,
+        "title": "green cropped slouch pants",
+        "group": null
+      },
+      {
+        "id": 102706,
+        "title": "gray stretch-jersey yoga leggings",
+        "group": null
+      }
+    ]
+  },
+  {
+    "split": "holdout",
+    "kind": "photo",
+    "reference": 152798,
+    "text": "розовая",
+    "number": 24,
+    "translation": "pink top",
+    "note": "Поиск по Fashion200K. Признаки в описании: pink. Порядок определён по фотографии.",
+    "catalog_size": 192,
+    "results": [
+      {
+        "id": 154108,
+        "title": "blue lexi ruffle open shoulder woven top",
+        "group": null
+      },
+      {
+        "id": 154434,
+        "title": "pink v-neck pieced lace rolled sleeve blouse",
+        "group": null
+      },
+      {
+        "id": 152863,
+        "title": "pink shirley linen blouse",
+        "group": null
+      },
+      {
+        "id": 157497,
+        "title": "pink long sleeve drape blouse",
+        "group": null
+      },
+      {
+        "id": 156041,
+        "title": "multicolor tanya woven applique trim blouse",
+        "group": null
+      },
+      {
+        "id": 159485,
+        "title": "pink petite bell sleeve blouse",
+        "group": null
+      },
+      {
+        "id": 158573,
+        "title": "pink dot jacquard drape top",
+        "group": null
+      },
+      {
+        "id": 153866,
+        "title": "pink sheer flower applique blouse",
+        "group": null
+      },
+      {
+        "id": 158827,
+        "title": "pink plus size self-tie waist top",
+        "group": null
+      },
+      {
+        "id": 157885,
+        "title": "multicolor pink stripe ruffle blouse",
+        "group": null
+      }
+    ]
+  }
+]
