@@ -34,9 +34,7 @@ def main():
             noun = {"dresses":"dress", "skirts":"skirt", "tops":"top", "jackets":"jacket", "pants":"pants"}[category]
             prompts = [f"a photo of a {noun} with {term}" for term in terms]
             vectors = service.encoder.texts(prompts)
-            ids = {item["id"] for item in items}
-            key = next(k for k in service.cache if set(k[1]) == ids)
-            embeddings = dict(zip(key[1], service.cache[key][0]))
+            embeddings = {item["id"]: service.cached_embedding("demo", item["id"]) for item in items}
             def score(item):
                 similarities = vectors @ embeddings[item["id"]]
                 return item["score"] + float(np.min(similarities)) * 0.7

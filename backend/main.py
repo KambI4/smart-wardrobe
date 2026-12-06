@@ -25,7 +25,9 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
         app.state.dataset = FashionDataset(dataset_dir)
         app.state.store = WardrobeStore(runtime)
         app.state.search = SearchService(MODEL_DIR, app.state.dataset, app.state.store,
-                                         ROOT / "data/derived/demo-catalog.json")
+                                         ROOT / "data/derived/demo-catalog.json",
+                                         ROOT / "experiments/comparison-001/adapter.pt",
+                                         runtime / "clip-features.npz")
         yield
 
     app = FastAPI(title="Умный гардероб", lifespan=lifespan)
@@ -66,7 +68,8 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
     @app.get("/api/similar/{origin}/{item_id}")
     def similar(origin: Literal["wardrobe", "demo"], item_id: str,
                 source: Literal["wardrobe", "demo"], limit: int = Query(12, ge=1, le=48),
-                refinement: str = Query("", max_length=500)):
+                refinement: str = Query("", max_length=500),
+                model: Literal["original", "adapted"] = "original"):
         try:
             if origin == "wardrobe":
                 query_id = item_id
@@ -84,13 +87,24 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
                 category = app.state.dataset.row(query_id)["category1"] if origin == "demo" else None
                 return app.state.search.search(source, refinement.strip(), image, limit,
                                                exclude_id=query_id if origin == source else None,
-                                               reference_category=category)
+                                               reference_category=category, model=model)
             return app.state.search.search(source, None, image, limit,
-                                           exclude_id=query_id if origin == source else None)
-        except InvalidRefinement as exc:
+                                           exclude_id=query_id if origin == source else None, model=model)
+        except (InvalidRefinement, ValueError) as exc:
             raise HTTPException(422, str(exc))
         except ModelUnavailable as exc:
             raise HTTPException(503, str(exc))
+
+    @app.post("/api/suggest")
+    def suggest(image: UploadFile = File(...)):
+        photo = read_upload(image)
+        try:
+            return app.state.search.suggest(photo)
+        except ModelUnavailable as exc:
+            raise HTTPException(503, str(exc))
+        except Exception:
+            logging.exception("CLIP suggestion failed")
+            raise HTTPException(503, "Не удалось определить вещь автоматически. Заполните поля вручную.")
 
     @app.post("/api/wardrobe", status_code=201)
     def add(name: str = Form(..., min_length=1, max_length=120),
@@ -122,7 +136,8 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
 
     @app.post("/api/search")
     def search(source: str = Form(...), text: str | None = Form(None),
-               image: UploadFile | None = File(None), limit: int = Form(12, ge=1, le=48)):
+               image: UploadFile | None = File(None), limit: int = Form(12, ge=1, le=48),
+               model: Literal["original", "adapted"] = Form("original")):
         if source not in ("wardrobe", "demo"):
             raise HTTPException(422, "Выберите свой гардероб или демонстрационный каталог")
         text = (text or "").strip()
@@ -130,9 +145,11 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
             raise HTTPException(422, "Введите описание или загрузите одно фото")
         if len(text) > 500:
             raise HTTPException(422, "Описание должно быть короче 500 символов")
+        if model == "adapted" and text and not image:
+            raise HTTPException(422, "Дообученные проекции применяются только к поиску по фотографии")
         photo = read_upload(image) if image else None
         try:
-            return app.state.search.search(source, text, photo, limit)
+            return app.state.search.search(source, text, photo, limit, model=model)
         except InvalidRefinement as exc:
             raise HTTPException(422, str(exc))
         except (ModelUnavailable, TranslationUnavailable) as exc:

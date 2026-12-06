@@ -1,0 +1,12 @@
+{
+  "original_test_recall5": 0.7333333333333333,
+  "seeds": 10,
+  "test_recall5_mean": 0.8253333333333333,
+  "test_recall5_std": 0.0028109134757052442,
+  "test_recall5_min": 0.82,
+  "test_recall5_max": 0.8266666666666667,
+  "difference_mean": 0.09199999999999997,
+  "seeds_above_original": 10,
+  "seeds_ci_excludes_zero": 10,
+  "stable_by_protocol": true
+}

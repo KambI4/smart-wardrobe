@@ -10,7 +10,17 @@ type Item = {
   image_url: string
 }
 type Collection = 'wardrobe' | 'demo'
-type SearchResult = { items: Item[]; catalog_size: number }
+type SearchResult = { items: Item[]; catalog_size: number; method?: string; search_note?: string | null }
+export type SearchModel = 'original' | 'adapted'
+
+// Recall@5 on the sealed Fashion200K test (experiments/comparison-001): same item, other view, 150 candidates.
+export function ModelSelect({value, onChange}: {value: SearchModel; onChange: (value: SearchModel) => void}) {
+  return <label title="Recall@5 на отложенном тесте Fashion200K: другой ракурс той же вещи среди 150 товаров">
+    Модель <select value={value} onChange={e => onChange(e.target.value as SearchModel)}>
+      <option value="original">Исходный CLIP · Recall@5 73,3%</option>
+      <option value="adapted">Дообученный CLIP · Recall@5 82,0%</option>
+    </select></label>
+}
 type Comparison = {
   query: Item
   target: Item
@@ -50,7 +60,8 @@ export function Similar({item, back}: {item: Item; back: () => void}) {
   const [source, setSource] = useState<Collection>(origin)
   const [draft, setDraft] = useState('')
   const [refinement, setRefinement] = useState('')
-  const result = useResult<SearchResult>(`/api/similar/${origin}/${encodeURIComponent(item.id)}?source=${source}&refinement=${encodeURIComponent(refinement)}`)
+  const [model, setModel] = useState<SearchModel>('adapted')
+  const result = useResult<SearchResult>(`/api/similar/${origin}/${encodeURIComponent(item.id)}?source=${source}&refinement=${encodeURIComponent(refinement)}&model=${model}`)
   return <section className="discovery">
     <button className="secondary" onClick={back}><ArrowLeft size={16}/>Назад к карточкам</button>
     <h1>Похожие вещи</h1>
@@ -59,6 +70,7 @@ export function Similar({item, back}: {item: Item; back: () => void}) {
       <label>Где искать <select value={source} onChange={e => setSource(e.target.value as Collection)}>
         <option value="wardrobe">Мой гардероб</option><option value="demo">Демонстрационный каталог</option>
       </select></label>
+      <ModelSelect value={model} onChange={setModel}/>
     </div>
     <form className="query" onSubmit={e => {e.preventDefault(); setRefinement(draft.trim())}}>
       <input aria-label="Уточнение к фотографии" placeholder="Например, такое же, но бордовое" value={draft} maxLength={500} onChange={e => setDraft(e.target.value)}/>
@@ -67,7 +79,8 @@ export function Similar({item, back}: {item: Item; back: () => void}) {
     {!result && <p role="status">Ищем похожие вещи…</p>}
     {result?.error && <p role="alert" className="error">{result.error}</p>}
     {result?.value && (result.value.items.length ? <>
-      <p>Показано {result.value.items.length} из {result.value.catalog_size} · по убыванию сходства</p>
+      <p>Показано {result.value.items.length} из {result.value.catalog_size} · по убыванию сходства · {result.value.method}</p>
+      {result.value.search_note && <p className="help">{result.value.search_note}</p>}
       <div className="grid">{result.value.items.map(other => <article className="card" key={other.id}>
         <div className="photo"><img loading="lazy" src={other.image_url} alt={other.name || other.category3}/></div>
         <div className="card-content"><h3>{other.name || other.category3}</h3></div>
