@@ -23,10 +23,37 @@ ATTRIBUTES = {
     "sleeveless": r"sleeveless|without sleeves|no sleeves",
     "long sleeves": r"long[- ]sleeve(?:d|s)?",
     "short sleeves": r"short[- ]sleeve(?:d|s)?",
-    "floral": r"floral|flowers?", "striped": r"striped|stripes", "plaid": r"plaid|checked",
+    "floral": r"floral|flowers?", "striped": r"striped|stripes?|pinstriped", "plaid": r"plaid|checked|checkered|tartan",
     "cropped": r"cropped|capri", "wide leg": r"wide[- ]leg(?:ged)?",
-    "leather": r"leather", "denim": r"denim", "lace": r"lace",
+    "leather": r"leather", "denim": r"denim|jean", "lace": r"lace",
 }
+
+# Translate short catalogue descriptions as units. Free-form sentences still
+# use the local translator, including sentences containing a negation.
+RUSSIAN_PHRASES = {
+    r"без рукавов": "sleeveless", r"с длинным рукавом": "long sleeve",
+    r"с коротким рукавом": "short sleeve", r"в полоску": "striped",
+    r"в клетку": "plaid", r"в цветочек": "floral",
+    r"темно-син\w*": "navy", r"оливков\w*": "olive", r"бордов\w*": "burgundy",
+    r"черн\w*": "black", r"бел\w*": "white", r"сер(?:ый|ая|ое|ые)": "gray",
+    r"син(?:ий|яя|ее|ие)": "blue", r"голуб\w*": "light blue",
+    r"розов\w*": "pink", r"желт\w*": "yellow", r"красн\w*": "red",
+    r"зелен\w*": "green", r"коричнев\w*": "brown", r"широк\w*": "wide leg",
+    r"укороченн\w*": "cropped", r"джинсов\w*": "denim",
+    r"кожан\w*": "leather", r"кружевн\w*": "lace",
+    r"платье": "dress", r"юбка": "skirt", r"блузка": "blouse",
+    r"брюки": "pants", r"куртка": "jacket", r"футболка": "t-shirt",
+    r"свитер": "sweater", r"джинсы": "jeans", r"топ": "top",
+}
+
+
+def catalogue_english(text):
+    if not re.fullmatch(r"[а-яёА-ЯЁ\s-]+", text):
+        return None
+    words = " ".join(text.lower().replace("ё", "е").split())
+    for pattern, replacement in RUSSIAN_PHRASES.items():
+        words = re.sub(r"\b(?:" + pattern + r")\b", replacement, words)
+    return None if re.search("[а-я]", words) else words
 
 
 def matches(pattern, text):
@@ -44,18 +71,40 @@ def attributes(query):
     return categories[0], terms
 
 
+# Properties of the reference that may survive a requested colour or sleeve change.
+CUTS = (
+    "pencil", "pleated", "flared", "peplum", "cargo", "cropped", "midi", "maxi", "mini",
+    "blazer", "shirt dress", "straight", "slouchy", "fitted", "wrap", "military", "bomber",
+    "double.breasted", "single.breasted", "sport coat", "lapel", "boxy", "oversized",
+    "a.line", "wide.leg", "skinny", "drawstring", "tapered", "button.down", "ruffle[ds]?",
+    "collar", "square neckline", "v.neck", "keyhole", "shift", "sheath", "tunic",
+    "lace", "denim", "striped?", "plaid", "floral", "knee.length", "loose fit",
+)
+SLEEVE_CUES = ("sleeveless", "long.sleeves?", "short.sleeves?", "spaghetti straps?")
+
+
+def reference_cues(reference, terms):
+    title = reference["category3"] or ""
+    # Later sentences can describe other pieces worn by the model.
+    caption = ". ".join((reference["text"] or "").split(". ")[:2])
+    patterns = CUTS if {"sleeveless", "long sleeves", "short sleeves"}.intersection(terms) else CUTS + SLEEVE_CUES
+    return tuple(p for p in patterns if matches(p, title + " " + caption))
+
 @lru_cache(maxsize=32)
-def matching_demo_rows(manifest, modified, category, terms):
+def matching_demo_rows(manifest, modified, category, terms, subtype=None, style=(), limit=64):
     # Read train metadata only. The original photo gallery and experiment splits stay independent.
     with closing(sqlite3.connect(manifest.as_uri() + "?mode=ro", uri=True)) as db:
-        rows = db.execute("""SELECT id, product_id, category3, text FROM records
+        rows = db.execute("""SELECT id, product_id, category2, category3, text FROM records
                              WHERE split='train' AND category1=? ORDER BY id""", (category,))
         selected = {}
         patterns = [re.compile(r"\b(?:" + ATTRIBUTES[t] + r")\b", re.I) for t in terms]
-        for row, product, title, caption in rows:
+        for row, product, subcategory, title, caption in rows:
             description = f"{title} {caption}"
-            if product not in selected and all(pattern.search(description) for pattern in patterns):
-                selected[product] = row
-                if len(selected) == 64:
-                    break
-    return list(selected.values())
+            if all(pattern.search(description) for pattern in patterns):
+                evidence = sum(bool(p.search(title)) + bool(p.search(caption)) for p in patterns)
+                main_description = title + " " + ". ".join(caption.split(". ")[:2])
+                style_hits = sum(matches(pattern, main_description) for pattern in style)
+                candidate = (-(style_hits + int(subtype == subcategory)), -evidence, row)
+                if product not in selected or candidate < selected[product]:
+                    selected[product] = candidate
+    return [entry[-1] for entry in sorted(selected.values())[:limit]]

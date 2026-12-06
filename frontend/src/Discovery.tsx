@@ -48,7 +48,9 @@ function Reference({item, label}: {item: Item; label: string}) {
 export function Similar({item, back}: {item: Item; back: () => void}) {
   const origin = typeof item.id === 'number' ? 'demo' : 'wardrobe'
   const [source, setSource] = useState<Collection>(origin)
-  const result = useResult<SearchResult>(`/api/similar/${origin}/${encodeURIComponent(item.id)}?source=${source}`)
+  const [draft, setDraft] = useState('')
+  const [refinement, setRefinement] = useState('')
+  const result = useResult<SearchResult>(`/api/similar/${origin}/${encodeURIComponent(item.id)}?source=${source}&refinement=${encodeURIComponent(refinement)}`)
   return <section className="discovery">
     <button className="secondary" onClick={back}><ArrowLeft size={16}/>Назад к карточкам</button>
     <h1>Похожие вещи</h1>
@@ -58,6 +60,10 @@ export function Similar({item, back}: {item: Item; back: () => void}) {
         <option value="wardrobe">Мой гардероб</option><option value="demo">Демонстрационный каталог</option>
       </select></label>
     </div>
+    <form className="query" onSubmit={e => {e.preventDefault(); setRefinement(draft.trim())}}>
+      <input aria-label="Уточнение к фотографии" placeholder="Например, такое же, но бордовое" value={draft} maxLength={500} onChange={e => setDraft(e.target.value)}/>
+      <button className="primary">Найти</button>
+    </form>
     {!result && <p role="status">Ищем похожие вещи…</p>}
     {result?.error && <p role="alert" className="error">{result.error}</p>}
     {result?.value && (result.value.items.length ? <>

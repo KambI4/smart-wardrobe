@@ -1,0 +1,254 @@
+[
+  {
+    "query": "красная кожаная куртка",
+    "id": 76786,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "красная кожаная куртка",
+    "id": 73422,
+    "rank": 2,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "красная кожаная куртка",
+    "id": 79134,
+    "rank": 3,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "красная кожаная куртка",
+    "id": 76262,
+    "rank": 4,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "красная кожаная куртка",
+    "id": 73550,
+    "rank": 5,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "зелёная блузка с коротким рукавом",
+    "id": 172308,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "зелёная блузка с коротким рукавом",
+    "id": 185561,
+    "rank": 2,
+    "before": "similar",
+    "after": "similar"
+  },
+  {
+    "query": "зелёная блузка с коротким рукавом",
+    "id": 180467,
+    "rank": 3,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "зелёная блузка с коротким рукавом",
+    "id": 179591,
+    "rank": 4,
+    "before": "similar",
+    "after": "similar"
+  },
+  {
+    "query": "зелёная блузка с коротким рукавом",
+    "id": 181909,
+    "rank": 5,
+    "before": "similar",
+    "after": "similar"
+  },
+  {
+    "query": "серая юбка в полоску",
+    "id": 123578,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "серая юбка в полоску",
+    "id": 119381,
+    "rank": 2,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "серая юбка в полоску",
+    "id": 122623,
+    "rank": 3,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "серая юбка в полоску",
+    "id": 118208,
+    "rank": 4,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "серая юбка в полоску",
+    "id": 146200,
+    "rank": 5,
+    "before": "similar",
+    "after": "similar"
+  },
+  {
+    "query": "розовые широкие брюки",
+    "id": 114240,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "розовые широкие брюки",
+    "id": 114294,
+    "rank": 2,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "розовые широкие брюки",
+    "id": 116458,
+    "rank": 3,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "розовые широкие брюки",
+    "id": 90619,
+    "rank": 4,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "розовые широкие брюки",
+    "id": 114381,
+    "rank": 5,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "синий джинсовый топ",
+    "id": 169833,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "синий джинсовый топ",
+    "id": 172925,
+    "rank": 2,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "синий джинсовый топ",
+    "id": 169634,
+    "rank": 3,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "синий джинсовый топ",
+    "id": 170368,
+    "rank": 4,
+    "before": "similar",
+    "after": "similar"
+  },
+  {
+    "query": "синий джинсовый топ",
+    "id": 163686,
+    "rank": 5,
+    "before": "similar",
+    "after": "similar"
+  },
+  {
+    "query": "бордовая юбка в клетку",
+    "id": 142016,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "жёлтое платье с длинным рукавом",
+    "id": 4896,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "жёлтое платье с длинным рукавом",
+    "id": 21139,
+    "rank": 2,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "жёлтое платье с длинным рукавом",
+    "id": 31006,
+    "rank": 3,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "жёлтое платье с длинным рукавом",
+    "id": 15419,
+    "rank": 4,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "жёлтое платье с длинным рукавом",
+    "id": 38881,
+    "rank": 5,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "чёрное платье в цветочек",
+    "id": 20844,
+    "rank": 1,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "чёрное платье в цветочек",
+    "id": 15353,
+    "rank": 2,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "чёрное платье в цветочек",
+    "id": 10578,
+    "rank": 3,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "чёрное платье в цветочек",
+    "id": 9878,
+    "rank": 4,
+    "before": "strong",
+    "after": "strong"
+  },
+  {
+    "query": "чёрное платье в цветочек",
+    "id": 14368,
+    "rank": 5,
+    "before": "strong",
+    "after": "strong"
+  }
+]

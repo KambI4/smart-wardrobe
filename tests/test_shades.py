@@ -19,3 +19,16 @@ def test_single_colour_intent():
     assert requested_shade("navy and white striped shirt") is None
     assert requested_shade("not burgundy") is None
     assert requested_shade(None) is None
+
+def test_gray_jacket_panels_outweigh_the_underlayer():
+    from ml.shades import gray_outerwear_score
+    from PIL import Image, ImageDraw
+
+    def layered(shell, shirt):
+        photo = Image.new("RGB", (64, 80), "white")
+        draw = ImageDraw.Draw(photo)
+        draw.rectangle((8, 10, 55, 70), fill=shell)
+        draw.rectangle((25, 12, 38, 68), fill=shirt)
+        return photo
+
+    assert gray_outerwear_score(layered("gray", "steelblue")) > gray_outerwear_score(layered("steelblue", "gray"))

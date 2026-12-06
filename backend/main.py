@@ -15,7 +15,7 @@ from backend.config import DATASET, MAX_UPLOAD, MODEL_DIR, ROOT, RUNTIME
 from backend.dataset import FashionDataset
 from backend.comparison import comparison_example
 from backend.storage import WardrobeStore
-from ml.search import ModelUnavailable, SearchService
+from ml.search import InvalidRefinement, ModelUnavailable, SearchService
 from ml.translation import TranslationUnavailable
 
 
@@ -65,7 +65,8 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
 
     @app.get("/api/similar/{origin}/{item_id}")
     def similar(origin: Literal["wardrobe", "demo"], item_id: str,
-                source: Literal["wardrobe", "demo"], limit: int = Query(12, ge=1, le=48)):
+                source: Literal["wardrobe", "demo"], limit: int = Query(12, ge=1, le=48),
+                refinement: str = Query("", max_length=500)):
         try:
             if origin == "wardrobe":
                 query_id = item_id
@@ -79,8 +80,15 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
         except OSError:
             raise HTTPException(422, "Не удалось прочитать фотографию вещи")
         try:
+            if refinement.strip():
+                category = app.state.dataset.row(query_id)["category1"] if origin == "demo" else None
+                return app.state.search.search(source, refinement.strip(), image, limit,
+                                               exclude_id=query_id if origin == source else None,
+                                               reference_category=category)
             return app.state.search.search(source, None, image, limit,
                                            exclude_id=query_id if origin == source else None)
+        except InvalidRefinement as exc:
+            raise HTTPException(422, str(exc))
         except ModelUnavailable as exc:
             raise HTTPException(503, str(exc))
 
@@ -118,13 +126,15 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
         if source not in ("wardrobe", "demo"):
             raise HTTPException(422, "Выберите свой гардероб или демонстрационный каталог")
         text = (text or "").strip()
-        if bool(text) == bool(image):
+        if not text and not image:
             raise HTTPException(422, "Введите описание или загрузите одно фото")
         if len(text) > 500:
             raise HTTPException(422, "Описание должно быть короче 500 символов")
         photo = read_upload(image) if image else None
         try:
             return app.state.search.search(source, text, photo, limit)
+        except InvalidRefinement as exc:
+            raise HTTPException(422, str(exc))
         except (ModelUnavailable, TranslationUnavailable) as exc:
             raise HTTPException(503, str(exc))
         except Exception:

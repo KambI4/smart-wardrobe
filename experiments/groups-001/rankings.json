@@ -1,0 +1,1044 @@
+[
+  {
+    "query": "белая джинсовая куртка",
+    "items": [
+      {
+        "id": 69134,
+        "category1": "jackets",
+        "category2": "denim jackets",
+        "category3": "white buttoned denim jacket",
+        "text": "white denim jacket with a front buttoned pocket and a front buttoned flap pocket. the jacket has a cropped fit and is made of denim material.",
+        "item_ID": "87720935_0",
+        "image_url": "/api/data/69134/image",
+        "score": 0.3239666223526001,
+        "visual_similarity": 0.3239666223526001,
+        "match_group": "strong"
+      },
+      {
+        "id": 68582,
+        "category1": "jackets",
+        "category2": "denim jackets",
+        "category3": "white jacket signature jean",
+        "text": "white denim jacket. the jacket has a front button and a front zipper. the jacket is made of denim material and has a white color. the jacket is a women's style and has a fitted cut. the jacket is a classic style and is suitable for casual wear.",
+        "item_ID": "15901770_0",
+        "image_url": "/api/data/68582/image",
+        "score": 0.3232811689376831,
+        "visual_similarity": 0.3232811689376831,
+        "match_group": "strong"
+      },
+      {
+        "id": 69981,
+        "category1": "jackets",
+        "category2": "denim jackets",
+        "category3": "slim rider denim jacket off white",
+        "text": "white denim jacket with a collared shirt underneath. the jacket has a front button and a zipper closure. the jacket is made of denim material and has a distressed look. the shirt underneath is white and has a collared design.",
+        "item_ID": "90150964_1",
+        "image_url": "/api/data/69981/image",
+        "score": 0.3151041865348816,
+        "visual_similarity": 0.3151041865348816,
+        "match_group": "strong"
+      },
+      {
+        "id": 69068,
+        "category1": "jackets",
+        "category2": "denim jackets",
+        "category3": "white colored denim jacket only macy's",
+        "text": "white denim jacket. the jacket has a classic design with a collar, front button closure, and two front pockets. the denim material is made of cotton and has a distressed look. the jacket is styled in a fashionable way and is suitable for both casual and semi-formal occasions.",
+        "item_ID": "83756906_0",
+        "image_url": "/api/data/69068/image",
+        "score": 0.3142606019973755,
+        "visual_similarity": 0.3142606019973755,
+        "match_group": "strong"
+      },
+      {
+        "id": 69300,
+        "category1": "jackets",
+        "category2": "denim jackets",
+        "category3": "curve girlfriend denim jacket off white",
+        "text": "white denim jacket with a collar. the jacket has a button and zipper closure, and it is made of denim material. the jacket is oversized and has a loose fit.",
+        "item_ID": "88317031_0",
+        "image_url": "/api/data/69300/image",
+        "score": 0.3132016658782959,
+        "visual_similarity": 0.3132016658782959,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "красная юбка в полоску",
+    "items": [
+      {
+        "id": 137009,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "red box pleat striped skater skirt",
+        "text": "striped red and white midi skirt. the skirt is made of a cotton and polyester blend material and has a fitted waistline. the stripes are horizontal and the skirt is knee-length.",
+        "item_ID": "89607849_0",
+        "image_url": "/api/data/137009/image",
+        "score": 0.33654719591140747,
+        "visual_similarity": 0.33654719591140747,
+        "match_group": "strong"
+      },
+      {
+        "id": 134867,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "red striped side lacing skirt",
+        "text": "striped skirt. the skirt is made of a red and white striped fabric. the stripes are thin and the skirt has a ruffled edge. the skirt is worn by a mannequin and is displayed on a white background.",
+        "item_ID": "80102010_0",
+        "image_url": "/api/data/134867/image",
+        "score": 0.3300184905529022,
+        "visual_similarity": 0.3300184905529022,
+        "match_group": "strong"
+      },
+      {
+        "id": 120665,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "red do it now outline skirt",
+        "text": "woman wearing a striped skirt. the skirt is red and white with a ruffled edge. the woman is also wearing a white top with a ruffled edge.",
+        "item_ID": "90173798_0",
+        "image_url": "/api/data/120665/image",
+        "score": 0.320476233959198,
+        "visual_similarity": 0.320476233959198,
+        "match_group": "strong"
+      },
+      {
+        "id": 134664,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "red greenwich slit front skirt",
+        "text": "striped skirt with a wide waistband. the skirt has a black and white color scheme with a red stripe on the side. the fabric appears to be a cotton blend and the skirt has a loose fit.",
+        "item_ID": "75481423_0",
+        "image_url": "/api/data/134664/image",
+        "score": 0.319762647151947,
+        "visual_similarity": 0.319762647151947,
+        "match_group": "strong"
+      },
+      {
+        "id": 137540,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "red striped midi skirt",
+        "text": "striped red and black midi skirt. the skirt is made of a stretchy material and has a fitted waistline. the stripes are thin and evenly spaced.",
+        "item_ID": "89628490_0",
+        "image_url": "/api/data/137540/image",
+        "score": 0.3119087219238281,
+        "visual_similarity": 0.3119087219238281,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "синее платье без рукавов",
+    "items": [
+      {
+        "id": 1744,
+        "category1": "dresses",
+        "category2": "casual and day dresses",
+        "category3": "blue ponte bow dress",
+        "text": "blue dress with a bow on the back. the dress is a sleeveless style and has a fitted waistline. the material appears to be a stretchy fabric, and the dress is a midi length.",
+        "item_ID": "89051305_0",
+        "image_url": "/api/data/1744/image",
+        "score": 0.3240883946418762,
+        "visual_similarity": 0.3240883946418762,
+        "match_group": "strong"
+      },
+      {
+        "id": 2953,
+        "category1": "dresses",
+        "category2": "casual and day dresses",
+        "category3": "blue tiered dress",
+        "text": "blue dress with ruffles on the straps. the dress is a sleeveless style and has a flowy, casual look.",
+        "item_ID": "90050718_0",
+        "image_url": "/api/data/2953/image",
+        "score": 0.322399765253067,
+        "visual_similarity": 0.322399765253067,
+        "match_group": "strong"
+      },
+      {
+        "id": 1864,
+        "category1": "dresses",
+        "category2": "casual and day dresses",
+        "category3": "blue savannah dress",
+        "text": "blue dress with a red belt. the dress has a round neckline and a sleeveless design. the dress also features a white belt with a red trim. the dress is made of a lightweight material and has a flowy design.",
+        "item_ID": "89229399_1",
+        "image_url": "/api/data/1864/image",
+        "score": 0.32014787197113037,
+        "visual_similarity": 0.32014787197113037,
+        "match_group": "strong"
+      },
+      {
+        "id": 2368,
+        "category1": "dresses",
+        "category2": "casual and day dresses",
+        "category3": "blue chiffon mock neck swing dress",
+        "text": "blue dress with a high neck and a low back. the dress is made of chiffon material and has a sleeveless design. the dress is styled in a shift dress fashion and is knee-length.",
+        "item_ID": "89595074_0",
+        "image_url": "/api/data/2368/image",
+        "score": 0.3185141682624817,
+        "visual_similarity": 0.3185141682624817,
+        "match_group": "strong"
+      },
+      {
+        "id": 277,
+        "category1": "dresses",
+        "category2": "casual and day dresses",
+        "category3": "blue double knit jersey sleeveless dress",
+        "text": "blue dress with a short sleeve and a neckline that is a little lower than a regular neckline. the dress is made of a shiny material and has a silver zipper on the back.",
+        "item_ID": "68845762_0",
+        "image_url": "/api/data/277/image",
+        "score": 0.3165322542190552,
+        "visual_similarity": 0.3165322542190552,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "чёрные широкие джинсы",
+    "items": [
+      {
+        "id": 113751,
+        "category1": "pants",
+        "category2": "wide-leg and palazzo pants",
+        "category3": "black wide leg trousers",
+        "text": "pair of black wide-legged pants with a cropped length. the pants have a loose fit and are made of a shiny material. they feature a series of small pleats and a zipper closure at the ankle.",
+        "item_ID": "88907108_0",
+        "image_url": "/api/data/113751/image",
+        "score": 0.3330356478691101,
+        "visual_similarity": 0.3330356478691101,
+        "match_group": "strong"
+      },
+      {
+        "id": 91909,
+        "category1": "pants",
+        "category2": "cropped pants",
+        "category3": "black noemi button front wide leg cropped trousers",
+        "text": "pair of black high-waisted pants with a cropped length and wide-legged style. the pants have a button and zipper closure, and they are made of a soft and stretchy material. the pants are styled with a loose fit and feature a high waistline, which is a popular trend in fashion. the cropped length and wide-legged style make these pants perfect for a variety of occasions, from casual outings to more formal events.",
+        "item_ID": "91198743_1",
+        "image_url": "/api/data/91909/image",
+        "score": 0.3300369083881378,
+        "visual_similarity": 0.3300369083881378,
+        "match_group": "strong"
+      },
+      {
+        "id": 113685,
+        "category1": "pants",
+        "category2": "wide-leg and palazzo pants",
+        "category3": "black nly alex wide leg trousers belt",
+        "text": "pair of black wide-leg pants with a tie waist. the pants have a flowy and loose fit, and the tie waist adds a stylish detail. the material appears to be a blend of cotton and polyester, making it a comfortable and versatile option for various occasions.",
+        "item_ID": "88779575_0",
+        "image_url": "/api/data/113685/image",
+        "score": 0.3266746699810028,
+        "visual_similarity": 0.3266746699810028,
+        "match_group": "strong"
+      },
+      {
+        "id": 90269,
+        "category1": "pants",
+        "category2": "cropped pants",
+        "category3": "black wide-legged cropped trousers",
+        "text": "pair of black wide-leg pants with a cropped length. the pants have a zipper closure and are made of a shiny material. the pants are styled with a loose fit and feature a wide leg that tapers towards the ankle.",
+        "item_ID": "90597363_0",
+        "image_url": "/api/data/90269/image",
+        "score": 0.3205639719963074,
+        "visual_similarity": 0.3205639719963074,
+        "match_group": "strong"
+      },
+      {
+        "id": 112433,
+        "category1": "pants",
+        "category2": "wide-leg and palazzo pants",
+        "category3": "black wide leg trousers",
+        "text": "pair of black pants. the pants are made of a shiny material and have a wide leg. the pants are worn by a woman who is standing and has her hands on her hips.",
+        "item_ID": "56926929_3",
+        "image_url": "/api/data/112433/image",
+        "score": 0.31891757249832153,
+        "visual_similarity": 0.31891757249832153,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "жёлтая блузка с длинным рукавом",
+    "items": [
+      {
+        "id": 158441,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "yellow v-neck top only macy's",
+        "text": "mustard yellow top with a v-neckline, long sleeves, and a tiered design.",
+        "item_ID": "91304560_0",
+        "image_url": "/api/data/158441/image",
+        "score": 0.3423389792442322,
+        "visual_similarity": 0.3423389792442322,
+        "match_group": "strong"
+      },
+      {
+        "id": 164531,
+        "category1": "tops",
+        "category2": "long sleeved tops",
+        "category3": "yellow mixed lace top",
+        "text": "yellow lace top with a high neckline and long sleeves. the lace is crocheted and has a floral pattern. the top is made of a soft, stretchy material and has a relaxed fit.",
+        "item_ID": "91100024_0",
+        "image_url": "/api/data/164531/image",
+        "score": 0.340282142162323,
+        "visual_similarity": 0.340282142162323,
+        "match_group": "strong"
+      },
+      {
+        "id": 168507,
+        "category1": "tops",
+        "category2": "long sleeved tops",
+        "category3": "black petite zoe cross front high neck long sleeve top",
+        "text": "mustard yellow crop top with long sleeves. the top is made of a stretchy material and has a scoop neckline. the sleeves are long and have a loose fit. the top is a basic crop top style and is not form-fitting.",
+        "item_ID": "91392446_1",
+        "image_url": "/api/data/168507/image",
+        "score": 0.33265623450279236,
+        "visual_similarity": 0.33265623450279236,
+        "match_group": "strong"
+      },
+      {
+        "id": 158299,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "yellow flowy blouse",
+        "text": "mustard yellow long sleeve collared shirt with a rounded hemline. the shirt is made of a soft, lightweight material and has a relaxed fit.",
+        "item_ID": "91291550_0",
+        "image_url": "/api/data/158299/image",
+        "score": 0.33194127678871155,
+        "visual_similarity": 0.33194127678871155,
+        "match_group": "strong"
+      },
+      {
+        "id": 172919,
+        "category1": "tops",
+        "category2": "shirts",
+        "category3": "yellow utility shirt only macy's",
+        "text": "mustard yellow, denim, casual, long sleeves, four pockets, button-down shirt",
+        "item_ID": "91060748_0",
+        "image_url": "/api/data/172919/image",
+        "score": 0.3237300515174866,
+        "visual_similarity": 0.3237300515174866,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "зелёная кружевная юбка",
+    "items": [
+      {
+        "id": 143647,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "green ava lace skirt",
+        "text": "green lace skirt. the skirt is made of a stretchy material and has a floral pattern. it is a short skirt that falls just above the knee.",
+        "item_ID": "91247371_0",
+        "image_url": "/api/data/143647/image",
+        "score": 0.3318869173526764,
+        "visual_similarity": 0.3318869173526764,
+        "match_group": "strong"
+      },
+      {
+        "id": 139161,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "multicolor eyelet asymmetrical skirt",
+        "text": "green knit skirt with a lace pattern. the skirt has a high waist and a slit on the side.",
+        "item_ID": "90317275_0",
+        "image_url": "/api/data/139161/image",
+        "score": 0.32278305292129517,
+        "visual_similarity": 0.32278305292129517,
+        "match_group": "strong"
+      },
+      {
+        "id": 138611,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "multicolor colore del dolce amare pencil skirt",
+        "text": "green lace skirt. the skirt is made of a sheer material and has a lace design. it is worn by a woman who is wearing a black bra.",
+        "item_ID": "90165733_0",
+        "image_url": "/api/data/138611/image",
+        "score": 0.3218376636505127,
+        "visual_similarity": 0.3218376636505127,
+        "match_group": "strong"
+      },
+      {
+        "id": 122168,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "green ruffled lace skirt",
+        "text": "green lace skirt. the skirt is made of a stretchy material and has a flirty, flowy design. it is a knee-length skirt with a lace overlay and a scalloped hemline. the color of the skirt is a deep green, almost teal, and it has a light sheen to it. the lace overlay is a darker shade of green and has a subtle pattern to it. the skirt is a fashionable piece that can be worn for various occasions.",
+        "item_ID": "90748045_1",
+        "image_url": "/api/data/122168/image",
+        "score": 0.3208039700984955,
+        "visual_similarity": 0.3208039700984955,
+        "match_group": "strong"
+      },
+      {
+        "id": 126206,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "green knee length skirt",
+        "text": "woman wearing a dark green lace skirt. the skirt is made of a shiny material and has a satin-like texture. the lace pattern is intricate and covers the entire skirt. the woman is also wearing a black top that is visible underneath the skirt.",
+        "item_ID": "91399493_0",
+        "image_url": "/api/data/126206/image",
+        "score": 0.3133707642555237,
+        "visual_similarity": 0.3133707642555237,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "розовая юбка в клетку",
+    "items": [
+      {
+        "id": 126370,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "multicolor knee length skirt",
+        "text": "pink and black plaid skirt.",
+        "item_ID": "91401912_0",
+        "image_url": "/api/data/126370/image",
+        "score": 0.32900846004486084,
+        "visual_similarity": 0.32900846004486084,
+        "match_group": "strong"
+      },
+      {
+        "id": 118203,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "multicolor wool linen-blend mini skirt",
+        "text": "brown plaid skirt with a pink lining. the skirt has a brown belt at the waist and is made of a wool blend material. the skirt is a knee-length and has a classic plaid pattern with pink and brown hues.",
+        "item_ID": "70254888_0",
+        "image_url": "/api/data/118203/image",
+        "score": 0.31993645429611206,
+        "visual_similarity": 0.31993645429611206,
+        "match_group": "strong"
+      },
+      {
+        "id": 149358,
+        "category1": "skirts",
+        "category2": "mini skirts",
+        "category3": "pink virgin wool mini skirt multicolor",
+        "text": "pink and black skirt with a pink and white checkered pattern. the skirt is made of a material that appears to be silk and has a high waist. it is a knee-length skirt with a zipper closure on the side. the skirt is styled in a fashionable manner and is suitable for both casual and formal occasions.",
+        "item_ID": "90833285_1",
+        "image_url": "/api/data/149358/image",
+        "score": 0.3048565983772278,
+        "visual_similarity": 0.3048565983772278,
+        "match_group": "strong"
+      },
+      {
+        "id": 123052,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "multicolor flared neoprene skirt",
+        "text": "brown and pink plaid skirt with a black belt. the skirt has a high waist and a wide, pleated design.",
+        "item_ID": "90906694_0",
+        "image_url": "/api/data/123052/image",
+        "score": 0.2978397011756897,
+        "visual_similarity": 0.2978397011756897,
+        "match_group": "similar",
+        "match_reason": "Сходство фотографии с запросом ниже порога."
+      },
+      {
+        "id": 135022,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "black asymmetric wrap skirt",
+        "text": "black and white skirt with a checkered pattern. the skirt has a pencil style and is made of a material that appears to be a blend of cotton and polyester. the skirt features a black and white checkered pattern with a pink and white stripe on the bottom. the skirt has a pencil style and is worn with a black top.",
+        "item_ID": "82370055_2",
+        "image_url": "/api/data/135022/image",
+        "score": 0.2909907102584839,
+        "visual_similarity": 0.2909907102584839,
+        "match_group": "similar",
+        "match_reason": "Сходство фотографии с запросом ниже порога."
+      }
+    ]
+  },
+  {
+    "query": "серая блузка без рукавов",
+    "items": [
+      {
+        "id": 186826,
+        "category1": "tops",
+        "category2": "sleeveless and tank tops",
+        "category3": "gray peplum hem tank top",
+        "text": "grey sleeveless top with a ruffled hem. the top is made of a stretchy material and has a rounded neckline.",
+        "item_ID": "76384814_0",
+        "image_url": "/api/data/186826/image",
+        "score": 0.340634822845459,
+        "visual_similarity": 0.340634822845459,
+        "match_group": "strong"
+      },
+      {
+        "id": 172294,
+        "category1": "tops",
+        "category2": "shirts",
+        "category3": "gray grey pattern layered shirt",
+        "text": "black and white dress with a collar. the dress has a black and white pattern and is made of a material that looks like a knit. the collar is white and has a black button. the dress is a sleeveless style and is worn by a woman.",
+        "item_ID": "91001385_3",
+        "image_url": "/api/data/172294/image",
+        "score": 0.3401564359664917,
+        "visual_similarity": 0.3401564359664917,
+        "match_group": "strong"
+      },
+      {
+        "id": 189743,
+        "category1": "tops",
+        "category2": "sleeveless and tank tops",
+        "category3": "gray rib knit tank",
+        "text": "gray tank top with a thin strap design. the tank top has a ribbed texture and a low back. it is made of a soft material, possibly cotton or a cotton blend. the tank top is a sleeveless design with a rounded neckline and a small slit on the back.",
+        "item_ID": "91193848_1",
+        "image_url": "/api/data/189743/image",
+        "score": 0.3323831558227539,
+        "visual_similarity": 0.3323831558227539,
+        "match_group": "strong"
+      },
+      {
+        "id": 191253,
+        "category1": "tops",
+        "category2": "sleeveless and tank tops",
+        "category3": "gray women's contrast basic top",
+        "text": "grey sleeveless top with a ruffled edge. the top is made of a soft material and has a round neckline. it is a crop top style and is worn with a grey skirt.",
+        "item_ID": "91276056_0",
+        "image_url": "/api/data/191253/image",
+        "score": 0.3318463861942291,
+        "visual_similarity": 0.3318463861942291,
+        "match_group": "strong"
+      },
+      {
+        "id": 176892,
+        "category1": "tops",
+        "category2": "shirts",
+        "category3": "multicolor sleeveless button-front mesh shirt",
+        "text": "gray tank top with a silver button on the front. the tank top is made of a lightweight material, possibly a knit or mesh, and has a loose fit. it is worn by a woman who is standing in front of a white background.",
+        "item_ID": "91390739_0",
+        "image_url": "/api/data/176892/image",
+        "score": 0.3296648859977722,
+        "visual_similarity": 0.3296648859977722,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "бежевая кожаная куртка",
+    "items": [
+      {
+        "id": 73896,
+        "category1": "jackets",
+        "category2": "leather jackets",
+        "category3": "beige faux leather cropped biker jacket buckle detail",
+        "text": "white leather jacket with zippers on the front. the jacket has a belted waist and a zipper on the sleeve. the jacket is styled in a fashionable way and is made of high-quality leather material.",
+        "item_ID": "85133367_3",
+        "image_url": "/api/data/73896/image",
+        "score": 0.3488824963569641,
+        "visual_similarity": 0.3488824963569641,
+        "match_group": "strong"
+      },
+      {
+        "id": 66422,
+        "category1": "jackets",
+        "category2": "casual jackets",
+        "category3": "natural leather moto jacket",
+        "text": "beige leather jacket with a zipper closure. the jacket has a belted waist and a silver zipper pull. the leather is soft and supple, and the jacket has a relaxed fit.",
+        "item_ID": "91189672_0",
+        "image_url": "/api/data/66422/image",
+        "score": 0.3435041308403015,
+        "visual_similarity": 0.3435041308403015,
+        "match_group": "strong"
+      },
+      {
+        "id": 77214,
+        "category1": "jackets",
+        "category2": "leather jackets",
+        "category3": "natural faux leather moto jacket",
+        "text": "beige leather jacket. the jacket has a zipper closure and a collar. it is a cropped jacket, which means it is shorter than a traditional jacket. the jacket is styled in a fashionable manner and is made of high-quality leather.",
+        "item_ID": "90769838_0",
+        "image_url": "/api/data/77214/image",
+        "score": 0.34043335914611816,
+        "visual_similarity": 0.34043335914611816,
+        "match_group": "strong"
+      },
+      {
+        "id": 75372,
+        "category1": "jackets",
+        "category2": "leather jackets",
+        "category3": "beige leather biker jacket",
+        "text": "beige leather jacket with a zipper closure and a silver zipper pull. the jacket has a collar, long sleeves, and a front zippered pocket. there are also two side pockets and a back vent. the jacket is worn by a mannequin and is displayed in a studio setting.",
+        "item_ID": "89742909_0",
+        "image_url": "/api/data/75372/image",
+        "score": 0.3387155830860138,
+        "visual_similarity": 0.3387155830860138,
+        "match_group": "strong"
+      },
+      {
+        "id": 74016,
+        "category1": "jackets",
+        "category2": "leather jackets",
+        "category3": "beige leather moto jacket",
+        "text": "beige leather jacket. the jacket has a zipper closure, two front pockets, and a collar. the jacket is styled in a fashionable manner and is made of high-quality leather.",
+        "item_ID": "87682344_0",
+        "image_url": "/api/data/74016/image",
+        "score": 0.3386373519897461,
+        "visual_similarity": 0.3386373519897461,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "зелёная юбка в полоску",
+    "items": [
+      {
+        "id": 130976,
+        "category1": "skirts",
+        "category2": "maxi skirts",
+        "category3": "blue bond tahiti long skirt",
+        "text": "green pleated skirt with a striped pattern. the pleats are evenly spaced and the skirt has a flowy and lightweight feel. the green color is a bright and vibrant shade, while the stripes are a mix of white, black, and gray. the skirt is a fashionable choice for a summer outfit.",
+        "item_ID": "90147547_2",
+        "image_url": "/api/data/130976/image",
+        "score": 0.33557653427124023,
+        "visual_similarity": 0.33557653427124023,
+        "match_group": "strong"
+      },
+      {
+        "id": 132602,
+        "category1": "skirts",
+        "category2": "maxi skirts",
+        "category3": "multicolor asymmetrical stripe skirt",
+        "text": "striped skirt with a green and white color scheme. the skirt has a ruffled design and is made of a material that appears to be a blend of cotton and polyester. the skirt is a midi length and features a slit on the side.",
+        "item_ID": "90820803_0",
+        "image_url": "/api/data/132602/image",
+        "score": 0.3310139775276184,
+        "visual_similarity": 0.3310139775276184,
+        "match_group": "strong"
+      },
+      {
+        "id": 117980,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "green knee length skirt",
+        "text": "striped skirt. the skirt is black and white and has a pleated design. it is a midi-length skirt that falls just above the knee. the stripes are thin and evenly spaced, and the skirt has a flowy and comfortable fit.",
+        "item_ID": "46463063_0",
+        "image_url": "/api/data/117980/image",
+        "score": 0.32960689067840576,
+        "visual_similarity": 0.32960689067840576,
+        "match_group": "strong"
+      },
+      {
+        "id": 122265,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "natural knee length skirt",
+        "text": "black and green pleated skirt. the skirt has a black base with green stripes on the sides. the pleats are evenly spaced and the skirt is made of a material that appears to be a blend of polyester and cotton. the skirt is styled in a fashionable manner and is suitable for both casual and formal occasions.",
+        "item_ID": "90771116_0",
+        "image_url": "/api/data/122265/image",
+        "score": 0.32892298698425293,
+        "visual_similarity": 0.32892298698425293,
+        "match_group": "strong"
+      },
+      {
+        "id": 119534,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "green citrus fruits pleated skirt",
+        "text": "green and light blue striped skirt. the skirt is made of a lightweight material and has a flowy, comfortable fit.",
+        "item_ID": "88815892_0",
+        "image_url": "/api/data/119534/image",
+        "score": 0.32247936725616455,
+        "visual_similarity": 0.32247936725616455,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "белое платье без рукавов",
+    "items": [
+      {
+        "id": 41144,
+        "category1": "dresses",
+        "category2": "mini and short dresses",
+        "category3": "white sleeveless chain belted dress",
+        "text": "white dress with a beaded belt around the waist. the dress has a sleeveless design and a fitted bodice with a zipper closure at the back. the beaded belt is made of a shiny material and adds a touch of glamour to the dress.",
+        "item_ID": "89449727_0",
+        "image_url": "/api/data/41144/image",
+        "score": 0.3231312930583954,
+        "visual_similarity": 0.3231312930583954,
+        "match_group": "strong"
+      },
+      {
+        "id": 16928,
+        "category1": "dresses",
+        "category2": "cocktail dresses",
+        "category3": "white sleeveless open-back dress",
+        "text": "white dress with a plunging neckline and a fit and flare silhouette. the dress is made of a stretchy material and has a satin finish. the dress is a sleeveless style with a high slit on the front and back. the neckline is a deep v-neckline that dips down to the navel. the dress is a form-fitting style that hugs the body and accentuates the curves.",
+        "item_ID": "91122501_0",
+        "image_url": "/api/data/16928/image",
+        "score": 0.31790870428085327,
+        "visual_similarity": 0.31790870428085327,
+        "match_group": "strong"
+      },
+      {
+        "id": 2498,
+        "category1": "dresses",
+        "category2": "casual and day dresses",
+        "category3": "white sleeveless popover dress",
+        "text": "white dress with a lace overlay. the dress has a high neckline and a low back. the lace overlay is white and has a satin finish. the dress is a sleeveless style and has a fitted silhouette.",
+        "item_ID": "89636720_1",
+        "image_url": "/api/data/2498/image",
+        "score": 0.31603872776031494,
+        "visual_similarity": 0.31603872776031494,
+        "match_group": "strong"
+      },
+      {
+        "id": 13147,
+        "category1": "dresses",
+        "category2": "cocktail dresses",
+        "category3": "white sleeveless pleat front detail dress",
+        "text": "white dress. the dress is made of a lightweight material and has a simple design. it is a sleeveless dress with a crew neckline and a fitted silhouette. the dress is suitable for a variety of occasions and can be dressed up or down depending on the occasion.",
+        "item_ID": "89805205_0",
+        "image_url": "/api/data/13147/image",
+        "score": 0.31592732667922974,
+        "visual_similarity": 0.31592732667922974,
+        "match_group": "strong"
+      },
+      {
+        "id": 156,
+        "category1": "dresses",
+        "category2": "casual and day dresses",
+        "category3": "white day dress",
+        "text": "white dress. the dress is made of a lightweight material and has a v-neckline. the dress is sleeveless and has a simple design.",
+        "item_ID": "65314835_0",
+        "image_url": "/api/data/156/image",
+        "score": 0.3140071630477905,
+        "visual_similarity": 0.3140071630477905,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "серые широкие джинсы",
+    "items": [
+      {
+        "id": 95971,
+        "category1": "pants",
+        "category2": "full length pants",
+        "category3": "gray marled knit fold-over pants",
+        "text": "pair of gray flare pants. the pants are made of a soft, stretchy material and have a flowy, wide leg design. they are gray in color and have a ribbed texture. the pants are worn by a woman who is standing and posing for the camera.",
+        "item_ID": "91393106_0",
+        "image_url": "/api/data/95971/image",
+        "score": 0.31683534383773804,
+        "visual_similarity": 0.31683534383773804,
+        "match_group": "strong"
+      },
+      {
+        "id": 112912,
+        "category1": "pants",
+        "category2": "wide-leg and palazzo pants",
+        "category3": "gray sailor cotton wide-leg pants",
+        "text": "pair of wide-legged pants that are made of a soft, stretchy material. the pants are gray in color and have a flowy, relaxed fit. they are designed to be worn comfortably and are suitable for casual wear.",
+        "item_ID": "79599134_0",
+        "image_url": "/api/data/112912/image",
+        "score": 0.3151313066482544,
+        "visual_similarity": 0.3151313066482544,
+        "match_group": "strong"
+      },
+      {
+        "id": 117817,
+        "category1": "pants",
+        "category2": "wide-leg and palazzo pants",
+        "category3": "gray cropped wide leg trouser",
+        "text": "pair of gray wide-leg pants. the pants have a loose fit and are made of a soft material. they are worn by a woman who is standing and smiling.",
+        "item_ID": "91424833_1",
+        "image_url": "/api/data/117817/image",
+        "score": 0.31453466415405273,
+        "visual_similarity": 0.31453466415405273,
+        "match_group": "strong"
+      },
+      {
+        "id": 95768,
+        "category1": "pants",
+        "category2": "full length pants",
+        "category3": "gray curve clean ponte peg trouser pintuck detail",
+        "text": "gray plus size pants outfit. the pants are loose and have a drawstring waist. the pants are made of a stretchy material and have a wide leg.",
+        "item_ID": "91317987_0",
+        "image_url": "/api/data/95768/image",
+        "score": 0.3129177689552307,
+        "visual_similarity": 0.3129177689552307,
+        "match_group": "strong"
+      },
+      {
+        "id": 105782,
+        "category1": "pants",
+        "category2": "skinny pants",
+        "category3": "multicolor elected muse skinny trousers tower grey",
+        "text": "pair of gray pants. the pants are made of a stretchy material and have a relaxed fit. they are gray in color and have a subtle sheen. the pants have a front zipper closure and a small front pocket. the pants are styled with a cropped length and have a wide leg.",
+        "item_ID": "89936208_3",
+        "image_url": "/api/data/105782/image",
+        "score": 0.31190231442451477,
+        "visual_similarity": 0.31190231442451477,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "красная блузка с длинным рукавом",
+    "items": [
+      {
+        "id": 158730,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "red plus solid point collar shirttail hem blouse",
+        "text": "red and white sweater. the red part is made of a thicker material, while the white part is made of a thinner material. the sweater has a crew neck and long sleeves.",
+        "item_ID": "91328548_0",
+        "image_url": "/api/data/158730/image",
+        "score": 0.33908480405807495,
+        "visual_similarity": 0.33908480405807495,
+        "match_group": "strong"
+      },
+      {
+        "id": 158454,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "red stitched blouse",
+        "text": "red blouse with long sleeves and a round neckline. the blouse has a pointed collar and a zipper closure on the front. the fabric is a shiny polyester and the blouse is styled in a casual fashion.",
+        "item_ID": "91306353_0",
+        "image_url": "/api/data/158454/image",
+        "score": 0.3368956744670868,
+        "visual_similarity": 0.3368956744670868,
+        "match_group": "strong"
+      },
+      {
+        "id": 159710,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "red josie bell sleeve silk blouse",
+        "text": "red top with long sleeves and a high round neckline. the top is made of a soft material and has a loose fit. the color of the top is burgundy and the sleeves are long and flowy.",
+        "item_ID": "91382781_0",
+        "image_url": "/api/data/159710/image",
+        "score": 0.33308374881744385,
+        "visual_similarity": 0.33308374881744385,
+        "match_group": "strong"
+      },
+      {
+        "id": 158312,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "red pleat front roll-tab sleeve blouse",
+        "text": "red blouse with a high collar and long sleeves. the fabric is a soft, flowing material, and the blouse has a loose fit. the buttons on the front are small and silver.",
+        "item_ID": "91292702_0",
+        "image_url": "/api/data/158312/image",
+        "score": 0.3307963013648987,
+        "visual_similarity": 0.3307963013648987,
+        "match_group": "strong"
+      },
+      {
+        "id": 161268,
+        "category1": "tops",
+        "category2": "long sleeved tops",
+        "category3": "red 10 long-sleeve t-shirt",
+        "text": "red t-shirt with a long sleeve and a round neckline. the material appears to be soft and comfortable, and the style is casual.",
+        "item_ID": "86746658_0",
+        "image_url": "/api/data/161268/image",
+        "score": 0.33024007081985474,
+        "visual_similarity": 0.33024007081985474,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "синяя кружевная юбка",
+    "items": [
+      {
+        "id": 151491,
+        "category1": "skirts",
+        "category2": "mini skirts",
+        "category3": "blue floral lace skater skirt",
+        "text": "dark blue lace skirt. the lace is crocheted and has a floral pattern. the skirt is fitted at the waist and flares out at the bottom. it is a mini-length skirt and has a zipper closure at the back.",
+        "item_ID": "91218141_0",
+        "image_url": "/api/data/151491/image",
+        "score": 0.3507806658744812,
+        "visual_similarity": 0.3507806658744812,
+        "match_group": "strong"
+      },
+      {
+        "id": 141526,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "blue lace a-line skirt",
+        "text": "blue lace skirt with a velvet-like texture. the skirt has a high waist and a flowy, tiered design. the lace is a mix of light and dark blue, and the skirt is made of a soft, stretchy material. the skirt is styled with a midi length and a flirty, feminine vibe.",
+        "item_ID": "90789183_0",
+        "image_url": "/api/data/141526/image",
+        "score": 0.3334452509880066,
+        "visual_similarity": 0.3334452509880066,
+        "match_group": "strong"
+      },
+      {
+        "id": 141572,
+        "category1": "skirts",
+        "category2": "mid length skirts",
+        "category3": "blue high-waist lace illusion skirt",
+        "text": "blue lace skirt. the skirt is made of a sheer material and has a lace design. it is worn with a black crop top and has a high waistline. the skirt is knee-length and has a flowy, feminine style.",
+        "item_ID": "90799260_0",
+        "image_url": "/api/data/141572/image",
+        "score": 0.33257994055747986,
+        "visual_similarity": 0.33257994055747986,
+        "match_group": "strong"
+      },
+      {
+        "id": 124308,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "blue floral guipure lace handkerchief hem skirt",
+        "text": "blue lace skirt with a floral design. the skirt has a high waist and a flowy, tiered design. the lace is made of a sheer material, and the skirt is made of a lightweight fabric. the skirt is styled with a relaxed fit and is suitable for a casual or semi-formal occasion.",
+        "item_ID": "91115632_0",
+        "image_url": "/api/data/124308/image",
+        "score": 0.3246888816356659,
+        "visual_similarity": 0.3246888816356659,
+        "match_group": "strong"
+      },
+      {
+        "id": 125923,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "blue knee length skirt",
+        "text": "black and blue skirt with a floral pattern. the skirt has a black background with blue flowers and a black lace trim. the skirt is a midi length and has a fitted waist with a flowing skirt.",
+        "item_ID": "91351514_0",
+        "image_url": "/api/data/125923/image",
+        "score": 0.32432714104652405,
+        "visual_similarity": 0.32432714104652405,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "чёрная юбка в клетку",
+    "items": [
+      {
+        "id": 152076,
+        "category1": "skirts",
+        "category2": "mini skirts",
+        "category3": "black bowery plaid miniskirt",
+        "text": "black and white plaid skirt. the skirt is made of a material that appears to be a cotton blend. the skirt has a high waist and a wide, elastic waistband. the skirt is a knee-length and has a straight cut. the pattern consists of black and white squares arranged in a checkerboard pattern.",
+        "item_ID": "91317144_0",
+        "image_url": "/api/data/152076/image",
+        "score": 0.335757851600647,
+        "visual_similarity": 0.335757851600647,
+        "match_group": "strong"
+      },
+      {
+        "id": 120065,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "black knee length skirt",
+        "text": "black and blue plaid skirt. the skirt has a black background with blue plaid design. the skirt is pleated and has a black belt at the waist. the hemline of the skirt is slightly above the knee.",
+        "item_ID": "89606789_0",
+        "image_url": "/api/data/120065/image",
+        "score": 0.33346277475357056,
+        "visual_similarity": 0.33346277475357056,
+        "match_group": "strong"
+      },
+      {
+        "id": 151217,
+        "category1": "skirts",
+        "category2": "mini skirts",
+        "category3": "black plaid faux wrap pleated miniskirt",
+        "text": "black and white plaid mini skirt. the skirt is made of a material that appears to be a blend of polyester and cotton. the skirt has a high waist and a pleated design. the black and white plaid pattern is noticeable and adds a touch of sophistication to the skirt.",
+        "item_ID": "91184729_0",
+        "image_url": "/api/data/151217/image",
+        "score": 0.32765910029411316,
+        "visual_similarity": 0.32765910029411316,
+        "match_group": "strong"
+      },
+      {
+        "id": 130827,
+        "category1": "skirts",
+        "category2": "maxi skirts",
+        "category3": "gray asymmetric plaid skirt",
+        "text": "plaid skirt with a black and white checkered pattern. the skirt has a black belt at the waist and a black and white checkered lining. the skirt is made of a soft material and has a flowy, loose fit. the skirt is a wrap style and has a black and white checkered pattern.",
+        "item_ID": "90060245_0",
+        "image_url": "/api/data/130827/image",
+        "score": 0.3208577632904053,
+        "visual_similarity": 0.3208577632904053,
+        "match_group": "strong"
+      },
+      {
+        "id": 125097,
+        "category1": "skirts",
+        "category2": "knee length skirts",
+        "category3": "black x tartan pencil skirt back split",
+        "text": "black and white plaid skirt. the skirt is made of a material that appears to be a blend of cotton and polyester. the skirt has a high waist and a wide, flaring bottom. the pattern consists of black and white vertical stripes with a subtle checkered design. the skirt is worn by a woman who is standing and appears to be wearing a white shirt underneath.",
+        "item_ID": "91243570_0",
+        "image_url": "/api/data/125097/image",
+        "score": 0.32055145502090454,
+        "visual_similarity": 0.32055145502090454,
+        "match_group": "strong"
+      }
+    ]
+  },
+  {
+    "query": "розовая блузка без рукавов",
+    "items": [
+      {
+        "id": 153613,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "pink judith sleeveless silk blouse",
+        "text": "pink sleeveless blouse with a v-neckline and a scooped back. the blouse is made of a stretchy fabric and has a loose fit.",
+        "item_ID": "89476527_0",
+        "image_url": "/api/data/153613/image",
+        "score": 0.34330862760543823,
+        "visual_similarity": 0.34330862760543823,
+        "match_group": "strong"
+      },
+      {
+        "id": 159387,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "pink silk blouse",
+        "text": "pink silk blouse with a high neckline and a cowl-neckline. the blouse has a ruffled collar and a wide, ruffled neckline. the sleeveless blouse is a loose fit and has a satin-like texture.",
+        "item_ID": "91361718_0",
+        "image_url": "/api/data/159387/image",
+        "score": 0.33689528703689575,
+        "visual_similarity": 0.33689528703689575,
+        "match_group": "strong"
+      },
+      {
+        "id": 191470,
+        "category1": "tops",
+        "category2": "sleeveless and tank tops",
+        "category3": "pink flowy strap top",
+        "text": "pink tank top. it is made of a soft material and has a rounded neckline. the tank top is sleeveless and has a simple design.",
+        "item_ID": "91292576_0",
+        "image_url": "/api/data/191470/image",
+        "score": 0.33442720770835876,
+        "visual_similarity": 0.33442720770835876,
+        "match_group": "strong"
+      },
+      {
+        "id": 155898,
+        "category1": "tops",
+        "category2": "blouses",
+        "category3": "pink lace inset v-neck high/low blouse",
+        "text": "pink lace top with a black strap. the top is a sleeveless, v-neck design with a lace overlay on the front. the back of the top has a black strap that crosses over the chest and ties at the back. the top is a fashionable and stylish piece of clothing.",
+        "item_ID": "91137085_0",
+        "image_url": "/api/data/155898/image",
+        "score": 0.33363986015319824,
+        "visual_similarity": 0.33363986015319824,
+        "match_group": "strong"
+      },
+      {
+        "id": 188500,
+        "category1": "tops",
+        "category2": "sleeveless and tank tops",
+        "category3": "pink judith silk blouse",
+        "text": "pink sleeveless blouse with a v-neck and a pleated front. the blouse is made of a lightweight material and has a flowy fit.",
+        "item_ID": "89768347_0",
+        "image_url": "/api/data/188500/image",
+        "score": 0.3334375023841858,
+        "visual_similarity": 0.3334375023841858,
+        "match_group": "strong"
+      }
+    ]
+  }
+]

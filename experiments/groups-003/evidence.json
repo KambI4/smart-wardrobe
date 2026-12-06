@@ -1,0 +1,1425 @@
+[
+  {
+    "query": "белая джинсовая куртка",
+    "split": "dev",
+    "rank": "1",
+    "id": "69134",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.03893482685089111",
+    "new_group": "similar",
+    "margins": {
+      "white": 0.031116366386413574,
+      "denim": -0.03893482685089111
+    },
+    "confirmed": [
+      "white",
+      "denim"
+    ]
+  },
+  {
+    "query": "белая джинсовая куртка",
+    "split": "dev",
+    "rank": "2",
+    "id": "68582",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.00962918996810913",
+    "new_group": "similar",
+    "margins": {
+      "white": 0.028946101665496826,
+      "denim": -0.00962918996810913
+    },
+    "confirmed": [
+      "white",
+      "denim"
+    ]
+  },
+  {
+    "query": "белая джинсовая куртка",
+    "split": "dev",
+    "rank": "3",
+    "id": "69981",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.0263025164604187",
+    "new_group": "similar",
+    "margins": {
+      "white": 0.006438910961151123,
+      "denim": -0.0263025164604187
+    },
+    "confirmed": [
+      "white",
+      "denim"
+    ]
+  },
+  {
+    "query": "белая джинсовая куртка",
+    "split": "dev",
+    "rank": "4",
+    "id": "69068",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.009112626314163208",
+    "new_group": "similar",
+    "margins": {
+      "white": 0.016770660877227783,
+      "denim": -0.009112626314163208
+    },
+    "confirmed": [
+      "white",
+      "denim"
+    ]
+  },
+  {
+    "query": "белая джинсовая куртка",
+    "split": "dev",
+    "rank": "5",
+    "id": "69300",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.03503754734992981",
+    "new_group": "similar",
+    "margins": {
+      "white": 0.01650822162628174,
+      "denim": -0.03503754734992981
+    },
+    "confirmed": [
+      "white",
+      "denim"
+    ]
+  },
+  {
+    "query": "красная юбка в полоску",
+    "split": "dev",
+    "rank": "1",
+    "id": "137009",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "0.01422932744026184",
+    "new_group": "strong",
+    "margins": {
+      "red": 0.01422932744026184,
+      "striped": 0.02665606141090393
+    },
+    "confirmed": [
+      "red",
+      "striped"
+    ]
+  },
+  {
+    "query": "красная юбка в полоску",
+    "split": "dev",
+    "rank": "2",
+    "id": "134867",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.00932285189628601",
+    "new_group": "strong",
+    "margins": {
+      "red": 0.00932285189628601,
+      "striped": 0.03977859020233154
+    },
+    "confirmed": [
+      "red",
+      "striped"
+    ]
+  },
+  {
+    "query": "красная юбка в полоску",
+    "split": "dev",
+    "rank": "3",
+    "id": "120665",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "0.010828644037246704",
+    "new_group": "strong",
+    "margins": {
+      "red": 0.010828644037246704,
+      "striped": 0.03282707929611206
+    },
+    "confirmed": [
+      "red"
+    ]
+  },
+  {
+    "query": "красная юбка в полоску",
+    "split": "dev",
+    "rank": "4",
+    "id": "134664",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "0.0011679232120513916",
+    "new_group": "strong",
+    "margins": {
+      "red": 0.0011679232120513916,
+      "striped": 0.03368276357650757
+    },
+    "confirmed": [
+      "red"
+    ]
+  },
+  {
+    "query": "красная юбка в полоску",
+    "split": "dev",
+    "rank": "5",
+    "id": "137540",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.002632349729537964",
+    "new_group": "strong",
+    "margins": {
+      "red": 0.002632349729537964,
+      "striped": 0.03226134181022644
+    },
+    "confirmed": [
+      "red",
+      "striped"
+    ]
+  },
+  {
+    "query": "синее платье без рукавов",
+    "split": "dev",
+    "rank": "1",
+    "id": "1744",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.0033102035522460938",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.017442524433135986,
+      "sleeveless": 0.0033102035522460938
+    },
+    "confirmed": [
+      "blue"
+    ]
+  },
+  {
+    "query": "синее платье без рукавов",
+    "split": "dev",
+    "rank": "2",
+    "id": "2953",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.005286097526550293",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.02255341410636902,
+      "sleeveless": 0.005286097526550293
+    },
+    "confirmed": [
+      "blue"
+    ]
+  },
+  {
+    "query": "синее платье без рукавов",
+    "split": "dev",
+    "rank": "3",
+    "id": "1864",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.000606536865234375",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.01947009563446045,
+      "sleeveless": 0.000606536865234375
+    },
+    "confirmed": [
+      "blue"
+    ]
+  },
+  {
+    "query": "синее платье без рукавов",
+    "split": "dev",
+    "rank": "4",
+    "id": "2368",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.008809953927993774",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.008809953927993774,
+      "sleeveless": 0.009850382804870605
+    },
+    "confirmed": [
+      "blue"
+    ]
+  },
+  {
+    "query": "синее платье без рукавов",
+    "split": "dev",
+    "rank": "5",
+    "id": "277",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.010233104228973389",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.010233104228973389,
+      "sleeveless": 0.028674662113189697
+    },
+    "confirmed": [
+      "blue",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "чёрные широкие джинсы",
+    "split": "dev",
+    "rank": "1",
+    "id": "113751",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.03840413689613342",
+    "new_group": "similar",
+    "margins": {
+      "black": 0.013985276222229004,
+      "wide leg": 0.020883411169052124,
+      "jeans": -0.03840413689613342
+    },
+    "confirmed": [
+      "black",
+      "wide leg"
+    ]
+  },
+  {
+    "query": "чёрные широкие джинсы",
+    "split": "dev",
+    "rank": "2",
+    "id": "91909",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.021909117698669434",
+    "new_group": "similar",
+    "margins": {
+      "black": 0.02196258306503296,
+      "wide leg": 0.024255573749542236,
+      "jeans": -0.021909117698669434
+    },
+    "confirmed": [
+      "black",
+      "wide leg"
+    ]
+  },
+  {
+    "query": "чёрные широкие джинсы",
+    "split": "dev",
+    "rank": "3",
+    "id": "113685",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.03944706916809082",
+    "new_group": "similar",
+    "margins": {
+      "black": 0.0219668447971344,
+      "wide leg": 0.016741394996643066,
+      "jeans": -0.03944706916809082
+    },
+    "confirmed": [
+      "black",
+      "wide leg"
+    ]
+  },
+  {
+    "query": "чёрные широкие джинсы",
+    "split": "dev",
+    "rank": "4",
+    "id": "90269",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.04040989279747009",
+    "new_group": "similar",
+    "margins": {
+      "black": 0.019299864768981934,
+      "wide leg": 0.017773836851119995,
+      "jeans": -0.04040989279747009
+    },
+    "confirmed": [
+      "black",
+      "wide leg"
+    ]
+  },
+  {
+    "query": "чёрные широкие джинсы",
+    "split": "dev",
+    "rank": "5",
+    "id": "112433",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.03608977794647217",
+    "new_group": "similar",
+    "margins": {
+      "black": 0.020167887210845947,
+      "wide leg": 0.0006588399410247803,
+      "jeans": -0.03608977794647217
+    },
+    "confirmed": [
+      "black",
+      "wide leg"
+    ]
+  },
+  {
+    "query": "жёлтая блузка с длинным рукавом",
+    "split": "dev",
+    "rank": "1",
+    "id": "158441",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.0064032673835754395",
+    "new_group": "strong",
+    "margins": {
+      "yellow": 0.029252290725708008,
+      "long sleeves": 0.0064032673835754395,
+      "blouse": 0.012573063373565674
+    },
+    "confirmed": [
+      "yellow"
+    ]
+  },
+  {
+    "query": "жёлтая блузка с длинным рукавом",
+    "split": "dev",
+    "rank": "2",
+    "id": "164531",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.008633196353912354",
+    "new_group": "similar",
+    "margins": {
+      "yellow": 0.030832260847091675,
+      "long sleeves": 0.0041359663009643555,
+      "blouse": -0.008633196353912354
+    },
+    "confirmed": [
+      "yellow",
+      "long sleeves"
+    ]
+  },
+  {
+    "query": "жёлтая блузка с длинным рукавом",
+    "split": "dev",
+    "rank": "3",
+    "id": "168507",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.017968952655792236",
+    "new_group": "similar",
+    "margins": {
+      "yellow": 0.04766601324081421,
+      "long sleeves": 0.014586150646209717,
+      "blouse": -0.017968952655792236
+    },
+    "confirmed": [
+      "long sleeves"
+    ]
+  },
+  {
+    "query": "жёлтая блузка с длинным рукавом",
+    "split": "dev",
+    "rank": "4",
+    "id": "158299",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.008620142936706543",
+    "new_group": "strong",
+    "margins": {
+      "yellow": 0.037698566913604736,
+      "long sleeves": 0.008620142936706543,
+      "blouse": 0.012145072221755981
+    },
+    "confirmed": [
+      "yellow",
+      "blouse"
+    ]
+  },
+  {
+    "query": "жёлтая блузка с длинным рукавом",
+    "split": "dev",
+    "rank": "5",
+    "id": "172919",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.007007896900177002",
+    "new_group": "similar",
+    "margins": {
+      "yellow": 0.03703981637954712,
+      "long sleeves": -0.007007896900177002,
+      "blouse": 0.039618030190467834
+    },
+    "confirmed": [
+      "yellow"
+    ]
+  },
+  {
+    "query": "зелёная кружевная юбка",
+    "split": "dev",
+    "rank": "1",
+    "id": "143647",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.020630300045013428",
+    "new_group": "strong",
+    "margins": {
+      "green": 0.020630300045013428,
+      "lace": 0.0251273512840271
+    },
+    "confirmed": [
+      "green",
+      "lace"
+    ]
+  },
+  {
+    "query": "зелёная кружевная юбка",
+    "split": "dev",
+    "rank": "2",
+    "id": "139161",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.019643664360046387",
+    "new_group": "similar",
+    "margins": {
+      "green": 0.004561662673950195,
+      "lace": -0.019643664360046387
+    },
+    "confirmed": []
+  },
+  {
+    "query": "зелёная кружевная юбка",
+    "split": "dev",
+    "rank": "3",
+    "id": "138611",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.01599755883216858",
+    "new_group": "strong",
+    "margins": {
+      "green": 0.01599755883216858,
+      "lace": 0.038118064403533936
+    },
+    "confirmed": []
+  },
+  {
+    "query": "зелёная кружевная юбка",
+    "split": "dev",
+    "rank": "4",
+    "id": "122168",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.0001957416534423828",
+    "new_group": "strong",
+    "margins": {
+      "green": 0.0001957416534423828,
+      "lace": 0.012760758399963379
+    },
+    "confirmed": [
+      "green",
+      "lace"
+    ]
+  },
+  {
+    "query": "зелёная кружевная юбка",
+    "split": "dev",
+    "rank": "5",
+    "id": "126206",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.0001367032527923584",
+    "new_group": "strong",
+    "margins": {
+      "green": 0.022252917289733887,
+      "lace": -0.0001367032527923584
+    },
+    "confirmed": [
+      "green"
+    ]
+  },
+  {
+    "query": "розовая юбка в клетку",
+    "split": "dev",
+    "rank": "1",
+    "id": "126370",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.01356971263885498",
+    "new_group": "strong",
+    "margins": {
+      "pink": 0.01356971263885498,
+      "plaid": 0.04539906978607178
+    },
+    "confirmed": []
+  },
+  {
+    "query": "розовая юбка в клетку",
+    "split": "dev",
+    "rank": "2",
+    "id": "118203",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "0.005171716213226318",
+    "new_group": "strong",
+    "margins": {
+      "pink": 0.005171716213226318,
+      "plaid": 0.03372982144355774
+    },
+    "confirmed": []
+  },
+  {
+    "query": "розовая юбка в клетку",
+    "split": "dev",
+    "rank": "3",
+    "id": "149358",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.021142631769180298",
+    "new_group": "similar",
+    "margins": {
+      "pink": 0.04212629795074463,
+      "plaid": -0.021142631769180298
+    },
+    "confirmed": [
+      "pink"
+    ]
+  },
+  {
+    "query": "розовая юбка в клетку",
+    "split": "dev",
+    "rank": "4",
+    "id": "123052",
+    "all_visible": "1",
+    "group": "similar",
+    "margin": "-0.017884790897369385",
+    "new_group": "similar",
+    "margins": {
+      "pink": -0.017884790897369385,
+      "plaid": 0.004870563745498657
+    },
+    "confirmed": []
+  },
+  {
+    "query": "розовая юбка в клетку",
+    "split": "dev",
+    "rank": "5",
+    "id": "135022",
+    "all_visible": "0",
+    "group": "similar",
+    "margin": "-0.01707160472869873",
+    "new_group": "similar",
+    "margins": {
+      "pink": -0.01707160472869873,
+      "plaid": 0.009275883436203003
+    },
+    "confirmed": []
+  },
+  {
+    "query": "серая блузка без рукавов",
+    "split": "dev",
+    "rank": "1",
+    "id": "186826",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.05938160419464111",
+    "new_group": "similar",
+    "margins": {
+      "gray": 0.022109955549240112,
+      "sleeveless": 0.030239462852478027,
+      "blouse": -0.05938160419464111
+    },
+    "confirmed": [
+      "gray",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "серая блузка без рукавов",
+    "split": "dev",
+    "rank": "2",
+    "id": "172294",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.029926270246505737",
+    "new_group": "similar",
+    "margins": {
+      "gray": 0.026175856590270996,
+      "sleeveless": 0.030438482761383057,
+      "blouse": -0.029926270246505737
+    },
+    "confirmed": [
+      "gray"
+    ]
+  },
+  {
+    "query": "серая блузка без рукавов",
+    "split": "dev",
+    "rank": "3",
+    "id": "189743",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.08122459053993225",
+    "new_group": "similar",
+    "margins": {
+      "gray": 0.021273493766784668,
+      "sleeveless": 0.03830555081367493,
+      "blouse": -0.08122459053993225
+    },
+    "confirmed": [
+      "gray",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "серая блузка без рукавов",
+    "split": "dev",
+    "rank": "4",
+    "id": "191253",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.050925254821777344",
+    "new_group": "similar",
+    "margins": {
+      "gray": 0.033594876527786255,
+      "sleeveless": 0.023336708545684814,
+      "blouse": -0.050925254821777344
+    },
+    "confirmed": [
+      "gray",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "серая блузка без рукавов",
+    "split": "dev",
+    "rank": "5",
+    "id": "176892",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.03203105926513672",
+    "new_group": "similar",
+    "margins": {
+      "gray": 0.023554503917694092,
+      "sleeveless": 0.017954915761947632,
+      "blouse": -0.03203105926513672
+    },
+    "confirmed": [
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "бежевая кожаная куртка",
+    "split": "test",
+    "rank": "1",
+    "id": "73896",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.0008117556571960449",
+    "new_group": "strong",
+    "margins": {
+      "beige": 0.017022550106048584,
+      "leather": -0.0008117556571960449
+    },
+    "confirmed": [
+      "beige",
+      "leather"
+    ]
+  },
+  {
+    "query": "бежевая кожаная куртка",
+    "split": "test",
+    "rank": "2",
+    "id": "66422",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "1.0281801223754883e-05",
+    "new_group": "strong",
+    "margins": {
+      "beige": 0.022026777267456055,
+      "leather": 1.0281801223754883e-05
+    },
+    "confirmed": [
+      "leather"
+    ]
+  },
+  {
+    "query": "бежевая кожаная куртка",
+    "split": "test",
+    "rank": "3",
+    "id": "77214",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "0.0034941434860229492",
+    "new_group": "strong",
+    "margins": {
+      "beige": 0.017713189125061035,
+      "leather": 0.0034941434860229492
+    },
+    "confirmed": [
+      "leather"
+    ]
+  },
+  {
+    "query": "бежевая кожаная куртка",
+    "split": "test",
+    "rank": "4",
+    "id": "75372",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "0.008146613836288452",
+    "new_group": "strong",
+    "margins": {
+      "beige": 0.029485195875167847,
+      "leather": 0.008146613836288452
+    },
+    "confirmed": [
+      "beige",
+      "leather"
+    ]
+  },
+  {
+    "query": "бежевая кожаная куртка",
+    "split": "test",
+    "rank": "5",
+    "id": "74016",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.0034196674823760986",
+    "new_group": "strong",
+    "margins": {
+      "beige": 0.022496670484542847,
+      "leather": 0.0034196674823760986
+    },
+    "confirmed": [
+      "beige",
+      "leather"
+    ]
+  },
+  {
+    "query": "зелёная юбка в полоску",
+    "split": "test",
+    "rank": "1",
+    "id": "130976",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.009391933679580688",
+    "new_group": "similar",
+    "margins": {
+      "green": 0.034262895584106445,
+      "striped": -0.009391933679580688
+    },
+    "confirmed": []
+  },
+  {
+    "query": "зелёная юбка в полоску",
+    "split": "test",
+    "rank": "2",
+    "id": "132602",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.015651077032089233",
+    "new_group": "strong",
+    "margins": {
+      "green": 0.015651077032089233,
+      "striped": 0.03305128216743469
+    },
+    "confirmed": [
+      "striped"
+    ]
+  },
+  {
+    "query": "зелёная юбка в полоску",
+    "split": "test",
+    "rank": "3",
+    "id": "117980",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.007818937301635742",
+    "new_group": "strong",
+    "margins": {
+      "green": 0.007818937301635742,
+      "striped": 0.025232911109924316
+    },
+    "confirmed": [
+      "green"
+    ]
+  },
+  {
+    "query": "зелёная юбка в полоску",
+    "split": "test",
+    "rank": "4",
+    "id": "122265",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.002971351146697998",
+    "new_group": "strong",
+    "margins": {
+      "green": 0.025387227535247803,
+      "striped": -0.002971351146697998
+    },
+    "confirmed": []
+  },
+  {
+    "query": "зелёная юбка в полоску",
+    "split": "test",
+    "rank": "5",
+    "id": "119534",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.007591128349304199",
+    "new_group": "similar",
+    "margins": {
+      "green": 0.007068902254104614,
+      "striped": -0.007591128349304199
+    },
+    "confirmed": [
+      "green"
+    ]
+  },
+  {
+    "query": "белое платье без рукавов",
+    "split": "test",
+    "rank": "1",
+    "id": "41144",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.006962120532989502",
+    "new_group": "strong",
+    "margins": {
+      "white": 0.01514577865600586,
+      "sleeveless": 0.006962120532989502
+    },
+    "confirmed": [
+      "white",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "белое платье без рукавов",
+    "split": "test",
+    "rank": "2",
+    "id": "16928",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.017045646905899048",
+    "new_group": "strong",
+    "margins": {
+      "white": 0.031831562519073486,
+      "sleeveless": 0.017045646905899048
+    },
+    "confirmed": [
+      "white",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "белое платье без рукавов",
+    "split": "test",
+    "rank": "3",
+    "id": "2498",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.007541775703430176",
+    "new_group": "strong",
+    "margins": {
+      "white": 0.007541775703430176,
+      "sleeveless": 0.011926501989364624
+    },
+    "confirmed": [
+      "white",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "белое платье без рукавов",
+    "split": "test",
+    "rank": "4",
+    "id": "13147",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.01576325297355652",
+    "new_group": "strong",
+    "margins": {
+      "white": 0.017986714839935303,
+      "sleeveless": 0.01576325297355652
+    },
+    "confirmed": [
+      "white",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "белое платье без рукавов",
+    "split": "test",
+    "rank": "5",
+    "id": "156",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.010624676942825317",
+    "new_group": "similar",
+    "margins": {
+      "white": 0.013384878635406494,
+      "sleeveless": -0.010624676942825317
+    },
+    "confirmed": [
+      "white"
+    ]
+  },
+  {
+    "query": "серые широкие джинсы",
+    "split": "test",
+    "rank": "1",
+    "id": "95971",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.012877404689788818",
+    "new_group": "similar",
+    "margins": {
+      "gray": -0.0029336214065551758,
+      "wide leg": 0.007453203201293945,
+      "jeans": -0.012877404689788818
+    },
+    "confirmed": [
+      "gray"
+    ]
+  },
+  {
+    "query": "серые широкие джинсы",
+    "split": "test",
+    "rank": "2",
+    "id": "112912",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.0014840662479400635",
+    "new_group": "strong",
+    "margins": {
+      "gray": 0.0016922950744628906,
+      "wide leg": -0.0014840662479400635,
+      "jeans": 0.027655333280563354
+    },
+    "confirmed": [
+      "gray",
+      "wide leg"
+    ]
+  },
+  {
+    "query": "серые широкие джинсы",
+    "split": "test",
+    "rank": "3",
+    "id": "117817",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.03888598084449768",
+    "new_group": "similar",
+    "margins": {
+      "gray": -0.018666714429855347,
+      "wide leg": 0.016606628894805908,
+      "jeans": -0.03888598084449768
+    },
+    "confirmed": [
+      "gray",
+      "wide leg"
+    ]
+  },
+  {
+    "query": "серые широкие джинсы",
+    "split": "test",
+    "rank": "4",
+    "id": "95768",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.04395902156829834",
+    "new_group": "similar",
+    "margins": {
+      "gray": 0.013099074363708496,
+      "wide leg": 0.0029477477073669434,
+      "jeans": -0.04395902156829834
+    },
+    "confirmed": [
+      "gray"
+    ]
+  },
+  {
+    "query": "серые широкие джинсы",
+    "split": "test",
+    "rank": "5",
+    "id": "105782",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.010660022497177124",
+    "new_group": "similar",
+    "margins": {
+      "gray": -0.0014047622680664062,
+      "wide leg": -0.010660022497177124,
+      "jeans": -0.010094314813613892
+    },
+    "confirmed": [
+      "gray"
+    ]
+  },
+  {
+    "query": "красная блузка с длинным рукавом",
+    "split": "test",
+    "rank": "1",
+    "id": "158730",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.025606274604797363",
+    "new_group": "similar",
+    "margins": {
+      "red": 0.0358697772026062,
+      "long sleeves": 0.00874239206314087,
+      "blouse": -0.025606274604797363
+    },
+    "confirmed": [
+      "red",
+      "blouse"
+    ]
+  },
+  {
+    "query": "красная блузка с длинным рукавом",
+    "split": "test",
+    "rank": "2",
+    "id": "158454",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.004129141569137573",
+    "new_group": "strong",
+    "margins": {
+      "red": 0.027386248111724854,
+      "long sleeves": 0.011916518211364746,
+      "blouse": -0.004129141569137573
+    },
+    "confirmed": [
+      "red",
+      "blouse"
+    ]
+  },
+  {
+    "query": "красная блузка с длинным рукавом",
+    "split": "test",
+    "rank": "3",
+    "id": "159710",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.0056334733963012695",
+    "new_group": "similar",
+    "margins": {
+      "red": -0.001471102237701416,
+      "long sleeves": 0.01682451367378235,
+      "blouse": -0.0056334733963012695
+    },
+    "confirmed": [
+      "red",
+      "blouse"
+    ]
+  },
+  {
+    "query": "красная блузка с длинным рукавом",
+    "split": "test",
+    "rank": "4",
+    "id": "158312",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.009896516799926758",
+    "new_group": "similar",
+    "margins": {
+      "red": 0.0002490878105163574,
+      "long sleeves": 0.013315021991729736,
+      "blouse": -0.009896516799926758
+    },
+    "confirmed": [
+      "red",
+      "blouse"
+    ]
+  },
+  {
+    "query": "красная блузка с длинным рукавом",
+    "split": "test",
+    "rank": "5",
+    "id": "161268",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.01448822021484375",
+    "new_group": "similar",
+    "margins": {
+      "red": 0.030201196670532227,
+      "long sleeves": 0.02002468705177307,
+      "blouse": -0.01448822021484375
+    },
+    "confirmed": [
+      "red",
+      "long sleeves"
+    ]
+  },
+  {
+    "query": "синяя кружевная юбка",
+    "split": "test",
+    "rank": "1",
+    "id": "151491",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.002284616231918335",
+    "new_group": "strong",
+    "margins": {
+      "blue": -0.002284616231918335,
+      "lace": 0.03401458263397217
+    },
+    "confirmed": [
+      "blue",
+      "lace"
+    ]
+  },
+  {
+    "query": "синяя кружевная юбка",
+    "split": "test",
+    "rank": "2",
+    "id": "141526",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.00861009955406189",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.00861009955406189,
+      "lace": 0.022075265645980835
+    },
+    "confirmed": [
+      "blue",
+      "lace"
+    ]
+  },
+  {
+    "query": "синяя кружевная юбка",
+    "split": "test",
+    "rank": "3",
+    "id": "141572",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.009557217359542847",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.009557217359542847,
+      "lace": 0.02162495255470276
+    },
+    "confirmed": [
+      "blue",
+      "lace"
+    ]
+  },
+  {
+    "query": "синяя кружевная юбка",
+    "split": "test",
+    "rank": "4",
+    "id": "124308",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.008431971073150635",
+    "new_group": "strong",
+    "margins": {
+      "blue": 0.008431971073150635,
+      "lace": 0.023766756057739258
+    },
+    "confirmed": [
+      "blue",
+      "lace"
+    ]
+  },
+  {
+    "query": "синяя кружевная юбка",
+    "split": "test",
+    "rank": "5",
+    "id": "125923",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.0034494400024414062",
+    "new_group": "strong",
+    "margins": {
+      "blue": -0.0034494400024414062,
+      "lace": 0.01387205719947815
+    },
+    "confirmed": [
+      "blue"
+    ]
+  },
+  {
+    "query": "чёрная юбка в клетку",
+    "split": "test",
+    "rank": "1",
+    "id": "152076",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.012205153703689575",
+    "new_group": "strong",
+    "margins": {
+      "black": 0.012205153703689575,
+      "plaid": 0.026736468076705933
+    },
+    "confirmed": [
+      "black",
+      "plaid"
+    ]
+  },
+  {
+    "query": "чёрная юбка в клетку",
+    "split": "test",
+    "rank": "2",
+    "id": "120065",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.006069004535675049",
+    "new_group": "similar",
+    "margins": {
+      "black": -0.006069004535675049,
+      "plaid": 0.03802403807640076
+    },
+    "confirmed": [
+      "black"
+    ]
+  },
+  {
+    "query": "чёрная юбка в клетку",
+    "split": "test",
+    "rank": "3",
+    "id": "151217",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "0.0017114579677581787",
+    "new_group": "strong",
+    "margins": {
+      "black": 0.0017114579677581787,
+      "plaid": 0.028485000133514404
+    },
+    "confirmed": [
+      "black",
+      "plaid"
+    ]
+  },
+  {
+    "query": "чёрная юбка в клетку",
+    "split": "test",
+    "rank": "4",
+    "id": "130827",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.00023096799850463867",
+    "new_group": "strong",
+    "margins": {
+      "black": 0.00023096799850463867,
+      "plaid": 0.047265470027923584
+    },
+    "confirmed": [
+      "plaid"
+    ]
+  },
+  {
+    "query": "чёрная юбка в клетку",
+    "split": "test",
+    "rank": "5",
+    "id": "125097",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.003392934799194336",
+    "new_group": "strong",
+    "margins": {
+      "black": 0.003392934799194336,
+      "plaid": 0.053354889154434204
+    },
+    "confirmed": [
+      "black",
+      "plaid"
+    ]
+  },
+  {
+    "query": "розовая блузка без рукавов",
+    "split": "test",
+    "rank": "1",
+    "id": "153613",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "0.00699189305305481",
+    "new_group": "strong",
+    "margins": {
+      "pink": 0.04135793447494507,
+      "sleeveless": 0.025204747915267944,
+      "blouse": 0.00699189305305481
+    },
+    "confirmed": [
+      "pink",
+      "sleeveless",
+      "blouse"
+    ]
+  },
+  {
+    "query": "розовая блузка без рукавов",
+    "split": "test",
+    "rank": "2",
+    "id": "159387",
+    "all_visible": "0",
+    "group": "strong",
+    "margin": "-0.02484402060508728",
+    "new_group": "similar",
+    "margins": {
+      "pink": 0.022455453872680664,
+      "sleeveless": 0.028056979179382324,
+      "blouse": -0.02484402060508728
+    },
+    "confirmed": [
+      "pink",
+      "blouse"
+    ]
+  },
+  {
+    "query": "розовая блузка без рукавов",
+    "split": "test",
+    "rank": "3",
+    "id": "191470",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.08740153908729553",
+    "new_group": "similar",
+    "margins": {
+      "pink": 0.008384257555007935,
+      "sleeveless": 0.024957776069641113,
+      "blouse": -0.08740153908729553
+    },
+    "confirmed": [
+      "pink",
+      "sleeveless"
+    ]
+  },
+  {
+    "query": "розовая блузка без рукавов",
+    "split": "test",
+    "rank": "4",
+    "id": "155898",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.009933829307556152",
+    "new_group": "similar",
+    "margins": {
+      "pink": 0.02113226056098938,
+      "sleeveless": 0.024156242609024048,
+      "blouse": -0.009933829307556152
+    },
+    "confirmed": [
+      "pink",
+      "blouse"
+    ]
+  },
+  {
+    "query": "розовая блузка без рукавов",
+    "split": "test",
+    "rank": "5",
+    "id": "188500",
+    "all_visible": "1",
+    "group": "strong",
+    "margin": "-0.026701688766479492",
+    "new_group": "similar",
+    "margins": {
+      "pink": 0.02726885676383972,
+      "sleeveless": 0.022379755973815918,
+      "blouse": -0.026701688766479492
+    },
+    "confirmed": [
+      "pink",
+      "sleeveless",
+      "blouse"
+    ]
+  }
+]

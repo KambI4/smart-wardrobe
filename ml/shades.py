@@ -53,3 +53,23 @@ def fabric_scores(image):
             evidence = np.maximum(evidence, similarity)
         result.append(np.average(evidence, weights=weight))
     return result
+
+
+def gray_outerwear_score(image):
+    """Estimate neutral midtones on the two outer panels of a jacket."""
+    rgb = np.asarray(image.convert("RGB").resize((64, 80)), dtype=float) / 255
+    background = np.median(rgb[[0, 0, -1, -1], [0, -1, 0, -1]], axis=0)
+    values = []
+    for row in rgb[16:49]:
+        foreground = np.flatnonzero(np.linalg.norm(row - background, axis=1) > .18)
+        if len(foreground) < 14:
+            continue
+        left, right = foreground[[0, -1]]
+        width = right - left
+        for start, end in ((.07, .32), (.68, .93)):
+            panel = row[left + int(start*width):left + int(end*width)]
+            light = panel.mean(axis=1)
+            chroma = np.ptp(panel, axis=1)
+            values.extend(np.exp(-.5*(chroma/.058)**2) *
+                          np.clip((light-.09)/.15, 0, 1) * np.clip((.95-light)/.16, 0, 1))
+    return float(np.mean(values)) if values else 0.

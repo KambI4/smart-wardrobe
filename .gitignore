@@ -19,3 +19,5 @@ runtime/
 .env
 .env.*
 !.env.example
+!/experiments/attributes-001/review-*.jpg
+!/experiments/attributes-002/*.jpg

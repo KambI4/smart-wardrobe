@@ -1,0 +1,62 @@
+{
+  "query": "серая джинсовая куртка",
+  "before": [
+    69787,
+    70193,
+    68735,
+    70238,
+    68912
+  ],
+  "after": [
+    {
+      "id": 70275,
+      "category1": "jackets",
+      "category2": "denim jackets",
+      "category3": "gray grey denim jacket",
+      "text": "dark gray denim jacket with a black zipper. the jacket has a classic fit and features a front pocket with a button. the denim material is made of 100% cotton and has a soft texture. the jacket is styled in a casual fashion and is suitable for everyday wear.",
+      "item_ID": "90631567_0",
+      "image_url": "/api/data/70275/image",
+      "score": 0.5064936280250549
+    },
+    {
+      "id": 69445,
+      "category1": "jackets",
+      "category2": "denim jackets",
+      "category3": "gray grey denim dazed jacket",
+      "text": "denim jacket. the jacket is black in color and has a distressed look. it features a front button closure and a front pocket. the jacket is oversized and has a relaxed fit.",
+      "item_ID": "89189297_1",
+      "image_url": "/api/data/69445/image",
+      "score": 0.4874880015850067
+    },
+    {
+      "id": 69842,
+      "category1": "jackets",
+      "category2": "denim jackets",
+      "category3": "gray olivia denim biker jacket",
+      "text": "denim jacket with a black wash. the jacket has a zipper closure and a collar. the sleeves are long and have a cuffed design. the jacket is worn by a woman with a black top and a grey skirt.",
+      "item_ID": "89976640_0",
+      "image_url": "/api/data/69842/image",
+      "score": 0.48035967350006104
+    },
+    {
+      "id": 70530,
+      "category1": "jackets",
+      "category2": "denim jackets",
+      "category3": "gray stonewashed denim jacket",
+      "text": "gray denim jacket with a black collar and a black button. the jacket has a loose fit and is worn over a white shirt. the jacket also features a black belt with a silver buckle.",
+      "item_ID": "91019352_0",
+      "image_url": "/api/data/70530/image",
+      "score": 0.47749313712120056
+    },
+    {
+      "id": 69219,
+      "category1": "jackets",
+      "category2": "denim jackets",
+      "category3": "gray women's coated denim jacket indigo",
+      "text": "brown leather jacket with a gray leather collar. the jacket has a unique design with a patchwork of leather and fabric. the jacket also features a hood and a button on the front.",
+      "item_ID": "88010536_0",
+      "image_url": "/api/data/69219/image",
+      "score": 0.4648464322090149
+    }
+  ]
+}
