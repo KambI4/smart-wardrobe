@@ -176,6 +176,8 @@ class SearchService:
                 ids = json.loads(self.catalog_path.read_text(encoding="utf-8"))["ids"]
                 category, terms = attributes(english) if english else (None, ())
                 note = None
+                if image is not None and not combined and reference_category in NOUNS:
+                    ids = [i for i in ids if self.dataset.row(i)["category1"] == reference_category]
                 if category:
                     manifest = self.catalog_path.with_name("manifest.sqlite3").resolve()
                     subtype, style = None, ()
