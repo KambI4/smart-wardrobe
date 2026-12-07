@@ -15,3 +15,24 @@
 @media (max-width: 700px) {
   .image-query > input { flex: none; }
 }
+
+.outfit-advice { margin: .65rem 0; }
+.card .outfit-toggle {
+  min-height: 44px;
+  padding: .6rem .85rem;
+  gap: .6rem;
+  border-radius: .5rem;
+  background: var(--green);
+  color: #fff;
+  font-size: .95rem;
+  font-weight: 650;
+}
+[data-theme="dark"] .card .outfit-toggle { color: #172316; }
+.card .outfit-toggle:hover { filter: brightness(1.08); }
+.card .outfit-toggle:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.outfit-toggle span { flex: 1; }
+.outfit-advice[open] > summary .outfit-chevron { transform: rotate(180deg); }
+.outfit-advice .similar-action { display: block; text-align: left; }
+.outfit-result { display: flex; align-items: center; gap: .6rem; margin: .5rem 0; text-align: left; color: inherit; }
+.outfit-result img { width: 3rem; height: 4rem; object-fit: contain; }
+.outfit-result small { display: block; }

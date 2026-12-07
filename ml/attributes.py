@@ -10,7 +10,7 @@ CATEGORIES = {
     "skirts": r"skirts?",
     "pants": r"pants|trousers|jeans|leggings|joggers",
     "jackets": r"jackets?|blazers?|coats?",
-    "tops": r"tops?|blouses?|shirts?|sweaters?|t-shirts?",
+    "tops": r"tops?|blouses?|shirts?|sweaters?|cardigans?|tank tops?|t-shirts?",
 }
 ATTRIBUTES = {
     "olive": r"olive",
@@ -43,7 +43,7 @@ RUSSIAN_PHRASES = {
     r"кожан\w*": "leather", r"кружевн\w*": "lace",
     r"платье": "dress", r"юбка": "skirt", r"блузка": "blouse",
     r"брюки": "pants", r"куртка": "jacket", r"футболка": "t-shirt",
-    r"свитер": "sweater", r"джинсы": "jeans", r"топ": "top",
+    r"свитер": "sweater", r"джинсы": "jeans", r"топ": "top", r"майка": "tank top", r"кардиган": "cardigan", r"жакет": "blazer", r"рубашка": "shirt",
 }
 
 
@@ -91,7 +91,7 @@ def reference_cues(reference, terms):
     return tuple(p for p in patterns if matches(p, title + " " + caption))
 
 @lru_cache(maxsize=32)
-def matching_demo_rows(manifest, modified, category, terms, subtype=None, style=(), limit=64):
+def matching_demo_rows(manifest, modified, category, terms, subtype=None, style=(), limit=64, required_subtype=None):
     # Read train metadata only. The original photo gallery and experiment splits stay independent.
     with closing(sqlite3.connect(manifest.as_uri() + "?mode=ro", uri=True)) as db:
         rows = db.execute("""SELECT id, product_id, category2, category3, text FROM records
@@ -99,6 +99,8 @@ def matching_demo_rows(manifest, modified, category, terms, subtype=None, style=
         selected = {}
         patterns = [re.compile(r"\b(?:" + ATTRIBUTES[t] + r")\b", re.I) for t in terms]
         for row, product, subcategory, title, caption in rows:
+            if required_subtype and subcategory != required_subtype:
+                continue
             description = f"{title} {caption}"
             if all(pattern.search(description) for pattern in patterns):
                 evidence = sum(bool(p.search(title)) + bool(p.search(caption)) for p in patterns)

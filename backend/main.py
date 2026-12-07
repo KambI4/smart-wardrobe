@@ -73,14 +73,17 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
         try:
             if origin == "wardrobe":
                 query_id = item_id
+                card = app.state.store.get(query_id)
+                reference_name = card["name"]
                 category = {"Платья": "dresses", "Верх": "tops", "Брюки": "pants", "Юбки": "skirts",
-                            "Верхняя одежда": "jackets"}.get(app.state.store.get(query_id)["category"])
+                            "Верхняя одежда": "jackets"}.get(card["category"])
                 with Image.open(app.state.store.path(query_id)) as stored:
                     image = stored.convert("RGB")
             else:
                 query_id = int(item_id)
                 image = app.state.dataset.image(query_id)
                 category = app.state.dataset.row(query_id)["category1"]
+                reference_name = app.state.dataset.row(query_id)["category3"]
         except (KeyError, IndexError, ValueError, FileNotFoundError):
             raise HTTPException(404, "Исходная вещь или её фотография не найдена")
         except OSError:
@@ -88,7 +91,7 @@ def create_app(runtime: Path = RUNTIME, dataset_dir: Path = DATASET):
         try:
             return app.state.search.search(source, refinement.strip() or None, image, limit,
                                            exclude_id=query_id if origin == source else None,
-                                           reference_category=category, model=model)
+                                           reference_category=category, model=model, reference_name=reference_name)
         except (InvalidRefinement, ValueError) as exc:
             raise HTTPException(422, str(exc))
         except ModelUnavailable as exc:

@@ -144,7 +144,7 @@ class SearchService:
             return zero_shot.suggest(vector, garments, lambda g: self._texts(zero_shot.colour_prompts(g)))
 
     def search(self, source: str, text: str | None, image: Image.Image | None, limit: int,
-               exclude_id: str | int | None = None, reference_category=None, model: str = "original"):
+               exclude_id: str | int | None = None, reference_category=None, model: str = "original", reference_name=""):
         if model not in METHODS:
             raise ValueError("Неизвестная модель поиска")
         if model == "adapted" and text and image is None:
@@ -170,6 +170,7 @@ class SearchService:
             else:
                 english = (catalogue_english(text) or self.translator.english(text)) if text else None
             reference_product = None
+            identity_prompt = None
             if source == "demo":
                 if not self.catalog_path.exists():
                     raise ModelUnavailable("Демонстрационный каталог ещё не подготовлен.")
@@ -178,6 +179,31 @@ class SearchService:
                 note = None
                 if image is not None and not combined and reference_category in NOUNS:
                     ids = [i for i in ids if self.dataset.row(i)["category1"] == reference_category]
+                    manifest = self.catalog_path.with_name("manifest.sqlite3").resolve()
+                    subcategory = None
+                    name = reference_name.lower().replace("ё", "е")
+                    if isinstance(exclude_id, int):
+                        ref = self.dataset.row(exclude_id)
+                        subcategory = ref["category2"]
+                        reference_product = ref["item_ID"].rsplit("_", 1)[0]
+                    elif reference_category == "tops":
+                        for stem, label in (("футболк", "t-shirts"), ("блузк", "blouses"),
+                                            ("рубашк", "shirts"), ("майк", "sleeveless and tank tops")):
+                            if matches(stem + r"\w*", name):
+                                subcategory = label
+                                break
+                    if subcategory and manifest.exists():
+                        colours_in_name = [colour for colour, forms in zero_shot.COLOURS
+                                           if colour in ATTRIBUTES and (matches(ATTRIBUTES[colour], name) or
+                                               any(matches(form.lower().replace("ё", "е"), name) for form in forms))]
+                        terms = tuple(colours_in_name) if len(colours_in_name) == 1 else ()
+                        def shortlist(wanted):
+                            return matching_demo_rows(manifest, manifest.stat().st_mtime_ns, reference_category,
+                                                      wanted, required_subtype=subcategory, limit=96)
+                        ids = shortlist(terms) or shortlist(()) or ids
+                        if terms:
+                            identity_prompt = f"a photo of a {terms[0]} {subcategory}"
+
                 if category:
                     manifest = self.catalog_path.with_name("manifest.sqlite3").resolve()
                     subtype, style = None, ()
@@ -207,6 +233,8 @@ class SearchService:
             else:
                 visual_scores = embeddings @ query[0]
             scores = visual_scores.copy()
+            if identity_prompt:
+                scores += .65 * (embeddings @ self._texts([identity_prompt])[0])
             if combined:
                 gray_reference = self.encoder.images([image.convert("L").convert("RGB")])[0]
                 scores += .52 * (shape_vectors @ gray_reference) + .08 * (embeddings @ reference_vector)
