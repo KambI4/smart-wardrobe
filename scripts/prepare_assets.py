@@ -27,7 +27,7 @@ def provision(path, url, digest, verified):
     path.parent.mkdir(parents=True, exist_ok=True)
     partial = path.with_suffix(path.suffix + ".part")
     print(f"Downloading {key}", flush=True)
-    args = ["curl.exe", "--fail", "--location", "--retry", "3", "--output", str(partial)]
+    args = ["curl", "--fail", "--location", "--retry", "3", "--output", str(partial)]
     if partial.exists() and sha256(partial) == digest:
         partial.replace(path)
     else:
